@@ -1,0 +1,16 @@
+{
+  "best_current_strategy": {
+    "events_index": "corpus/runtime/events_indexable.jsonl",
+    "synthesis_index": "corpus/runtime/synthesis_indexable.jsonl",
+    "single_file_option": "corpus/runtime/combined_runtime_hybrid.jsonl"
+  },
+  "when_to_use_which": {
+    "fact_date_actor": "events_index",
+    "explanation_comparison_timeline": "synthesis_index_plus_events_index"
+  },
+  "notes": [
+    "Combined file is easiest to use quickly.",
+    "Two-index setup gives the best chatbot quality.",
+    "Base events.jsonl still contains richer metadata than runtime exports."
+  ]
+}

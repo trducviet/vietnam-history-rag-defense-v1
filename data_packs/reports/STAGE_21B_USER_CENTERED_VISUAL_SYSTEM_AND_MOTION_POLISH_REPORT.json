@@ -1,0 +1,67 @@
+{
+  "stage": "DATA_PACKS_STAGE_21B_USER_CENTERED_VISUAL_SYSTEM_AND_MOTION_POLISH",
+  "generated_at": "2026-05-27T04:59:25.872Z",
+  "status": "21B_USER_CENTERED_VISUAL_SYSTEM_PASSED_READY_FOR_DUAL_MODE_DEMO",
+  "frontend_modified": true,
+  "runtime_modified": false,
+  "corpus_modified": false,
+  "index_modified": false,
+  "default_profile_preserved": "stage20g2_candidate",
+  "changes": {
+    "self_hosted_vietnamese_fonts": true,
+    "local_editorial_visual_asset": true,
+    "design_system_documented": true,
+    "source_drawer_accessibility_improved": true,
+    "reduced_motion_supported": true,
+    "provider_error_copy_sanitized_in_primary_view": true
+  },
+  "qa": {
+    "screenshots_created": 7,
+    "viewports_checked": ["1440x1024", "1024x900", "390x844"],
+    "fonts_loaded_locally": true,
+    "hero_asset_loaded_locally": true,
+    "external_asset_requests": 0,
+    "horizontal_overflow_detected": false,
+    "reduced_motion_pass": true,
+    "primary_view_internal_terminology_exposed": false,
+    "cloud_answer_ui_captured": true
+  },
+  "runtime_smoke": {
+    "local": {
+      "http_status": 200,
+      "answer_present": true,
+      "citation_count": 1,
+      "served_by": "persistent_service",
+      "wall_latency_ms": 318.3,
+      "cloud_api_calls": 0,
+      "cloud_llm_calls": 0,
+      "cloud_embedding_calls": 0
+    },
+    "api_assisted": {
+      "http_status": 200,
+      "provider_available": true,
+      "answer_present": true,
+      "citation_count": 1,
+      "served_by": "persistent_service",
+      "wall_latency_ms": 7038.9,
+      "cloud_api_calls": 1,
+      "cloud_llm_calls": 1,
+      "cloud_embedding_calls": 0,
+      "technical_error_exposed_in_primary_view": false
+    },
+    "api_assisted_supplemental_comparison": {
+      "http_status": 200,
+      "answer_present": true,
+      "citation_count": 3,
+      "wall_latency_ms": 5489.7,
+      "cloud_api_calls": 1,
+      "cloud_llm_calls": 1,
+      "cloud_embedding_calls": 0
+    }
+  },
+  "warnings": [
+    "AI-assisted answer generation is explicitly cloud-backed and remains materially slower than the local retrieval-facing path in the current live checks."
+  ],
+  "blockers": [],
+  "report_path": "data_packs/reports/STAGE_21B_USER_CENTERED_VISUAL_SYSTEM_AND_MOTION_POLISH_REPORT.md"
+}

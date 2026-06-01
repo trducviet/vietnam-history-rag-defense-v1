@@ -1,0 +1,13 @@
+{
+  "stage": "DATA_PACKS_STAGE_21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA",
+  "upstream_stage": "DATA_PACKS_STAGE_20G5_PROMOTE_STAGE20G4_DEFAULT_AND_FINAL_DUAL_MODE_QA",
+  "upstream_status": "20G5_PROMOTION_PASSED_READY_FOR_FINAL_DEMO",
+  "default_profile_local": "stage20g2_candidate",
+  "default_profile_api": "stage20g2_candidate",
+  "local_endpoint": "POST /api/local-hybrid-chat",
+  "cloud_endpoint": "POST /api/9router-fast-chat",
+  "health_endpoint": "GET /api/web-demo-health",
+  "screenshot_scope": "local_no_cloud only",
+  "cloud_evidence_source": "Stage20G5 gate outputs; not rerun during screenshot QA",
+  "precondition_status": "PASS"
+}

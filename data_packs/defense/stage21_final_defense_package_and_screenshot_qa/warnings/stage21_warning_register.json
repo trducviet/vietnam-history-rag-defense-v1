@@ -1,0 +1,21 @@
+{
+  "stage": "DATA_PACKS_STAGE_21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA",
+  "warnings": [
+    {
+      "id": "controlled_demo_scope",
+      "severity": "medium",
+      "message": "Stage21 screenshots and Stage20G5 gates support controlled demonstration under tested conditions, not universal free-form correctness."
+    },
+    {
+      "id": "cloud_mode_latency",
+      "severity": "medium",
+      "message": "Stage20G5 API-fast/cloud gate average and p95 latency remain 4391.7 ms and 6656.3 ms because it invokes 9Router final generation."
+    },
+    {
+      "id": "historical_typescript_build_errors",
+      "severity": "medium",
+      "message": "Stage20G5 recorded that npm run build encounters pre-existing TypeScript errors in historical data-pack scripts; the tsx runtime endpoint gate passed."
+    }
+  ],
+  "blockers": []
+}

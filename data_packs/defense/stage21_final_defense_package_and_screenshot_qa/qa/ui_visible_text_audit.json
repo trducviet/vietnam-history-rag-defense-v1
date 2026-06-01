@@ -1,0 +1,7 @@
+{
+  "statusBadges": "LOCAL\nNO-CLOUD\n1930-1975 GOLD\nSTAGE20G5 FINAL\nDEFAULT",
+  "runtimeDescription": "Local no-cloud endpoint -> Stage20G5 default 1930-1975 profile -> residual-clean timeline, follow-up, citation and guard behavior.",
+  "evaluationPanel": "STAGE20G5 FINAL GATE\nLocal gate cases\n79 / 79\nResidual gaps\n0\nLocal cloud calls\n0\nLocal avg latency\n135.1 ms\nCloud avg latency\n4391.7 ms\n\nKết quả trên phạm vi gate đã chạy. Ready for controlled demo under tested conditions; chưa phải production-ready.",
+  "staleStage15Visible": false,
+  "staleLatencyVisible": false
+}

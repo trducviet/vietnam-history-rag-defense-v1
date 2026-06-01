@@ -1,0 +1,83 @@
+{
+  "stage": "DATA_PACKS_STAGE_20G5_PROMOTE_STAGE20G4_DEFAULT_AND_FINAL_DUAL_MODE_QA",
+  "generated_at": "2026-05-26T22:05:01.492062+00:00",
+  "status": "20G5_PROMOTION_PASSED_READY_FOR_FINAL_DEMO",
+  "default_runtime_changed": true,
+  "default_profile_local": "stage20g2_candidate",
+  "default_profile_api": "stage20g2_candidate",
+  "service_health_default": "stage20g2_candidate",
+  "service_version": "stage20g5",
+  "web_health_vector_index_provider": "stage20g2_candidate_local_faiss",
+  "smoke": {
+    "cases_run": 10,
+    "runtime_errors": 0,
+    "profiles_seen": [
+      "stage20g2_candidate"
+    ]
+  },
+  "gate": {
+    "request_data_profile_omitted": true,
+    "profiles_seen": [
+      "stage20g2_candidate"
+    ],
+    "local_cases_run": 79,
+    "local_avg_score_0_10": 10.0,
+    "local_min_score_0_10": 10.0,
+    "local_issue_count": 0,
+    "local_avg_latency_ms": 135.1,
+    "local_p95_latency_ms": 235.8,
+    "cloud_cases_run": 32,
+    "cloud_avg_score_0_10": 10.0,
+    "cloud_min_score_0_10": 10.0,
+    "cloud_issue_count": 0,
+    "cloud_avg_latency_ms": 4391.7,
+    "cloud_p95_latency_ms": 6656.3,
+    "remaining_gap_count": 0
+  },
+  "governance": {
+    "stage": "DATA_PACKS_STAGE_20G5_PROMOTE_STAGE20G4_DEFAULT_AND_FINAL_DUAL_MODE_QA",
+    "generated_at": "2026-05-26T22:05:01.492062+00:00",
+    "local_mode_cloud_calls": 0,
+    "local_mode_cloud_embedding_calls": 0,
+    "local_mode_cloud_llm_calls": 0,
+    "cloud_mode_cloud_api_calls": 32,
+    "cloud_mode_cloud_llm_calls": 32,
+    "cloud_mode_cloud_embedding_calls": 0,
+    "default_runtime_changed": true,
+    "default_profile_local": "stage20g2_candidate",
+    "default_profile_api": "stage20g2_candidate",
+    "request_data_profile_omitted_in_gate": true,
+    "active_corpus_mutation": false,
+    "active_sources_mutation": false,
+    "stage20g2_candidate_corpus_mutation": false,
+    "embedding_index_rebuilt": false,
+    "faiss_index_mutated": false,
+    "protected_hash_changes": {},
+    "secret_leak_detected": false,
+    "api_key_exposed_to_frontend": false,
+    "status": "PASS"
+  },
+  "warnings": [
+    {
+      "id": "cloud_latency_llm_bound",
+      "severity": "medium",
+      "message": "Cloud default avg latency is 4391.7 ms because API-fast intentionally calls 9Router LLM finalization."
+    },
+    {
+      "id": "npm_build_historical_ts_errors",
+      "severity": "medium",
+      "message": "npm run build failed due pre-existing TypeScript errors in historical scripts/data-pack files, not in the runtime files changed for Stage20G5. Runtime smoke and endpoint gate passed through tsx dev server."
+    }
+  ],
+  "blockers": [],
+  "output_paths": {
+    "artifact_root": "data_packs/runtime_promotion/stage20g5_promote_stage20g4_default_and_final_dual_mode_qa",
+    "local_outputs": "data_packs/runtime_promotion/stage20g5_promote_stage20g4_default_and_final_dual_mode_qa/outputs/local_default_outputs.jsonl",
+    "cloud_outputs": "data_packs/runtime_promotion/stage20g5_promote_stage20g4_default_and_final_dual_mode_qa/outputs/cloud_default_outputs.jsonl",
+    "raw_capture": "data_packs/runtime_promotion/stage20g5_promote_stage20g4_default_and_final_dual_mode_qa/raw_capture/default_dual_mode_questions_answers_raw.jsonl",
+    "local_answers_review": "data_packs/runtime_promotion/stage20g5_promote_stage20g4_default_and_final_dual_mode_qa/answers_review/local_default_questions_answers.md",
+    "cloud_answers_review": "data_packs/runtime_promotion/stage20g5_promote_stage20g4_default_and_final_dual_mode_qa/answers_review/cloud_default_questions_answers.md",
+    "gap_matrix": "data_packs/runtime_promotion/stage20g5_promote_stage20g4_default_and_final_dual_mode_qa/gap_matrix/stage20g5_default_gap_matrix.md"
+  },
+  "next_recommended_stage": "DATA_PACKS_STAGE_21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA"
+}

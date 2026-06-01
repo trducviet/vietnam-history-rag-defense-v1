@@ -1,0 +1,170 @@
+{
+  "audit_date": "2026-05-17T03:36:00+07:00",
+  "mode": "read_only",
+  "files": [
+    {
+      "path": "corpus/runtime/events_indexable.jsonl",
+      "type": "jsonl",
+      "size_bytes": 981318,
+      "records": 427,
+      "role": "runtime_event_index",
+      "importance": "high",
+      "has_doc_id": true,
+      "has_title": true,
+      "has_content": true,
+      "has_source_citation": true,
+      "has_period_year": true,
+      "canonical_only": true,
+      "doc_types": {
+        "event": 114,
+        "campaign": 99,
+        "battle": 46,
+        "institution_founding": 34,
+        "treaty": 30,
+        "conference": 24,
+        "reform": 23,
+        "program": 15,
+        "process": 14,
+        "law": 11,
+        "election": 5,
+        "uprising": 4,
+        "leadership_change": 3,
+        "crisis": 2,
+        "policy": 2,
+        "agreement_clause": 1
+      }
+    },
+    {
+      "path": "corpus/runtime/synthesis_indexable.jsonl",
+      "type": "jsonl",
+      "size_bytes": 304461,
+      "records": 101,
+      "role": "runtime_synthesis_index",
+      "importance": "high",
+      "has_doc_id": true,
+      "has_title": true,
+      "has_content": true,
+      "has_source_citation": true,
+      "has_period_year": true,
+      "doc_types": {
+        "person_profile": 32,
+        "timeline_summary": 26,
+        "comparison_note": 19,
+        "treaty_explainer": 16,
+        "period_overview": 8
+      }
+    },
+    {
+      "path": "corpus/runtime/combined_runtime_hybrid.jsonl",
+      "type": "jsonl",
+      "size_bytes": 1278027,
+      "records": 526,
+      "role": "runtime_combined_index",
+      "importance": "medium"
+    },
+    {
+      "path": "corpus/events.jsonl",
+      "type": "jsonl",
+      "size_bytes": 2299198,
+      "records": 434,
+      "role": "enrichment_source",
+      "importance": "high",
+      "has_doc_id": true,
+      "has_title": true,
+      "has_content": true,
+      "has_source_citation": true,
+      "has_period_year": true,
+      "has_classification": true,
+      "has_benchmark": true,
+      "has_retrieval_metadata": true,
+      "has_evidence": true,
+      "has_audit": true
+    },
+    {
+      "path": "corpus/sources.jsonl",
+      "type": "jsonl",
+      "size_bytes": 48817,
+      "records": 104,
+      "role": "source_provenance",
+      "importance": "high",
+      "has_doc_id": true,
+      "has_url": true
+    },
+    {
+      "path": "corpus/synthesis/synthesis_all.jsonl",
+      "type": "jsonl",
+      "size_bytes": 573058,
+      "records": 100,
+      "role": "synthesis_source",
+      "importance": "high"
+    },
+    {
+      "path": "links/event_entity_links.jsonl",
+      "type": "jsonl",
+      "size_bytes": 279551,
+      "records": 1779,
+      "role": "entity_links",
+      "importance": "medium"
+    },
+    {
+      "path": "links/synthesis_event_links.jsonl",
+      "type": "jsonl",
+      "size_bytes": 47468,
+      "records": 521,
+      "role": "synthesis_event_links",
+      "importance": "medium"
+    },
+    {
+      "path": "evaluation/qa_benchmark.jsonl",
+      "type": "jsonl",
+      "size_bytes": 27192,
+      "records": 48,
+      "role": "benchmark",
+      "importance": "high"
+    },
+    {
+      "path": "evaluation/retrieval_queries.jsonl",
+      "type": "jsonl",
+      "size_bytes": 20889,
+      "records": 48,
+      "role": "benchmark",
+      "importance": "high"
+    },
+    {
+      "path": "evaluation/hard_negatives.jsonl",
+      "type": "jsonl",
+      "size_bytes": 22843,
+      "records": 98,
+      "role": "benchmark",
+      "importance": "high"
+    }
+  ],
+  "embedding_caches": [
+    {"path": "cache/event_embeddings_10b.json", "size_bytes": 25988147, "role": "vector_cache"},
+    {"path": "cache/synthesis_embeddings_10b.json", "size_bytes": 6145498, "role": "vector_cache"},
+    {"path": "cache/query_embeddings_10b.json", "size_bytes": 607114, "role": "query_cache"},
+    {"path": "cache/embeddings.event.json", "size_bytes": 25917611, "role": "vector_cache_legacy"},
+    {"path": "cache/embeddings.synthesis.json", "size_bytes": 6082539, "role": "vector_cache_legacy"},
+    {"path": "cache/diagnostic-query-embeddings.json", "size_bytes": 2176654, "role": "diagnostic_cache"}
+  ],
+  "year_distribution_events": {
+    "1858-1884": 43,
+    "1885-1929": 37,
+    "1930-1945": 34,
+    "1946-1954": 86,
+    "1955-1975": 107,
+    "1976-2000": 53
+  },
+  "totals": {
+    "runtime_events": 427,
+    "runtime_synthesis": 101,
+    "runtime_combined": 526,
+    "base_events": 434,
+    "sources": 104,
+    "entity_links": 1779,
+    "synthesis_event_links": 521,
+    "qa_benchmark": 48,
+    "retrieval_queries": 48,
+    "hard_negatives": 98
+  }
+}

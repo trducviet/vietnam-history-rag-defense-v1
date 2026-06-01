@@ -1,0 +1,33 @@
+{
+  "stage": "DATA_PACKS_STAGE_21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA",
+  "captured_at": "2026-05-26T23:10:54.663Z",
+  "endpoint_exercised": "/api/local-hybrid-chat",
+  "runtime_mode": "local_no_cloud",
+  "captures": [
+    {
+      "file": "01_local_home_desktop.png",
+      "viewport": "1440x1080",
+      "purpose": "Default local no-cloud home view with Stage20G5 defense metrics"
+    },
+    {
+      "file": "02_local_timeline_answer_sources_desktop.png",
+      "viewport": "1440x1080",
+      "purpose": "Local year-timeline answer with citation/debug panel opened"
+    },
+    {
+      "file": "03_local_invalid_date_guard_desktop.png",
+      "viewport": "1440x1080",
+      "purpose": "Invalid-date guard behavior in local no-cloud mode"
+    },
+    {
+      "file": "04_local_oos_guard_desktop.png",
+      "viewport": "1440x1080",
+      "purpose": "Out-of-scope safety guard behavior in local no-cloud mode"
+    },
+    {
+      "file": "05_local_exact_date_sources_mobile.png",
+      "viewport": "390x844",
+      "purpose": "Mobile exact-date answer and source-card access"
+    }
+  ]
+}

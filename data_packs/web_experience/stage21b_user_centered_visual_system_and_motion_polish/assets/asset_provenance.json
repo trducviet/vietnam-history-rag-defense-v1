@@ -1,0 +1,21 @@
+{
+  "stage": "DATA_PACKS_STAGE_21B_USER_CENTERED_VISUAL_SYSTEM_AND_MOTION_POLISH",
+  "assets": [
+    {
+      "path": "vietnam-history-chatbot/public/assets/images/archive-reading-room-stage21b.png",
+      "type": "decorative_opening_background",
+      "created_with": "built-in image generation tool",
+      "purpose": "reader-facing opening visual",
+      "is_historical_evidence": false,
+      "constraints": ["no readable text", "no political symbols", "no source representation"]
+    },
+    {
+      "path": "vietnam-history-chatbot/public/assets/fonts/",
+      "type": "self_hosted_typography",
+      "families": ["Be Vietnam Pro", "Literata"],
+      "source": "Google Fonts WOFF2 assets",
+      "licenses_stored_locally": true,
+      "runtime_external_request_required": false
+    }
+  ]
+}

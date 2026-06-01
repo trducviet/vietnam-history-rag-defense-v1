@@ -1,0 +1,15 @@
+{
+  "validation_purpose": "Post-package health and local endpoint sanity check",
+  "health_service_ready": true,
+  "service_version": "stage20g5",
+  "health_default_profile": "stage20g2_candidate",
+  "query": "Ngày 30/4/1975 xảy ra sự kiện gì?",
+  "endpoint": "POST /api/local-hybrid-chat",
+  "endpoint_profile": "stage20g2_candidate",
+  "served_by": "persistent_service",
+  "cloud_api_calls": 0,
+  "cloud_llm_calls": 0,
+  "cloud_embedding_calls": 0,
+  "citation_count": 1,
+  "status": "PASS"
+}

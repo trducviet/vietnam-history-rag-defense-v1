@@ -1,0 +1,86 @@
+{
+  "audit_date": "2026-05-17T03:36:00+07:00",
+  "project": {
+    "name": "Vietnamese Historical RAG Chatbot",
+    "period": "1858-2000",
+    "tech": ["TypeScript", "Express", "OpenAI API"],
+    "models": {"embedding": "text-embedding-3-large", "router": "gpt-5-mini", "generation": "gpt-5.4"}
+  },
+  "data_summary": {
+    "events_runtime": 427,
+    "synthesis_runtime": 101,
+    "base_events": 434,
+    "sources": 104,
+    "qa_benchmark": 48,
+    "retrieval_queries": 48,
+    "hard_negatives": 98,
+    "blind_questions": 115,
+    "demo_questions": 14
+  },
+  "schema_summary": {
+    "event_id_format": "EVT_NNNN",
+    "synthesis_id_format": "SYN_*",
+    "source_id_format": "SRC_NNNN",
+    "key_fields": ["doc_id", "doc_source", "title", "summary", "text_for_embedding", "year", "source_ids", "canonical", "verification_status"],
+    "text_for_embedding_format": "Structured blocks: [TIÊU ĐỀ], [LOẠI], [THỜI GIAN], [NHÂN VẬT], [ĐỊA ĐIỂM], [TỪ KHÓA], [TÓM TẮT], [MÔ TẢ]"
+  },
+  "pipeline_summary": {
+    "steps": ["scope_guard", "query_router", "retrieval_orchestrator", "reranker", "evidence_selector", "context_builder", "answer_generator", "answer_verifier", "citation_enricher", "output_cleaner"],
+    "retrieval": "Dual-index BM25+Vector → Hybrid fusion (α=0.6) or RRF",
+    "answer": "GPT-5.4 with structured JSON output + deterministic verification"
+  },
+  "quality_issues": {
+    "unverified_events": 258,
+    "unverified_pct": 60.4,
+    "verified_events": 77,
+    "reviewed_events": 92,
+    "title_only_risk": false,
+    "duplicate_titles": 0
+  },
+  "integration_recommendation": {
+    "schema_decision": "keep_and_extend",
+    "staging": true,
+    "dedup_strategy": "title+year+doc_type matching",
+    "new_optional_fields": ["pack_id", "candidate_status", "import_recommendation"]
+  },
+  "reports_created": [
+    "reports/PROJECT_TREE_SUMMARY.md",
+    "reports/CURRENT_DATA_INVENTORY.md",
+    "reports/current-data-inventory.json",
+    "reports/CORPUS_SCHEMA_AUDIT.md",
+    "reports/corpus-schema-audit.json",
+    "reports/DATA_PIPELINE_AUDIT.md",
+    "reports/data-pipeline-audit.json",
+    "reports/RETRIEVAL_PIPELINE_AUDIT.md",
+    "reports/retrieval-pipeline-audit.json",
+    "reports/BENCHMARK_EVAL_AUDIT.md",
+    "reports/benchmark-eval-audit.json",
+    "reports/CURRENT_DATA_QUALITY_AUDIT.md",
+    "reports/current-data-quality-audit.json",
+    "reports/DATA_PACK_1930_1945_INTEGRATION_ANALYSIS.md",
+    "reports/data-pack-1930-1945-integration-analysis.json",
+    "reports/CLEAN_SUBMISSION_PLAN.md",
+    "reports/CHATGPT_HANDOFF_BUNDLE.md",
+    "reports/chatgpt-handoff-bundle.json"
+  ],
+  "chatgpt_questions": [
+    "Nên thiết kế DATA_PACK_1930_1945 mẫu thế nào?",
+    "Nên map schema mới vào schema cũ ra sao?",
+    "Nên normalize/import/eval bằng patch nào?",
+    "Có nên tạo staging corpus riêng không?",
+    "Cấu trúc data pack nào làm mẫu cho 1945-1954 và 1954-1975?",
+    "Cần bao nhiêu QA questions cho mỗi data pack mới?",
+    "Khi thêm data mới có cần regenerate toàn bộ embeddings?"
+  ],
+  "safety_confirmation": {
+    "code_modified": false,
+    "corpus_modified": false,
+    "api_called": false,
+    "env_modified": false,
+    "cache_modified": false,
+    "benchmark_modified": false,
+    "only_read_operations": true,
+    "only_new_files_created": true,
+    "new_files_location": "reports/ directory only"
+  }
+}

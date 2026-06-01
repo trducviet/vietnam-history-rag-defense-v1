@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-05-27T04:59:25.872Z",
+  "screenshots": [
+    {
+      "file": "01_home_desktop.png",
+      "viewport": "1440x1024",
+      "purpose": "Opening state with editorial visual system"
+    },
+    {
+      "file": "02_local_answer_sources_desktop.png",
+      "viewport": "1440x1024",
+      "purpose": "Local answer and readable citations"
+    },
+    {
+      "file": "03_cloud_mode_disclosure_desktop.png",
+      "viewport": "1440x1024",
+      "purpose": "Explicit AI interpretation mode disclosure"
+    },
+    {
+      "file": "04_home_tablet.png",
+      "viewport": "1024x900",
+      "purpose": "Tablet responsive opening state"
+    },
+    {
+      "file": "05_home_mobile.png",
+      "viewport": "390x844",
+      "purpose": "Mobile opening state"
+    },
+    {
+      "file": "06_source_drawer_mobile.png",
+      "viewport": "390x844",
+      "purpose": "Mobile source drawer and backdrop"
+    },
+    {
+      "file": "07_cloud_answer_sources_desktop.png",
+      "viewport": "1440x1024",
+      "purpose": "AI-assisted answer with retrieved sources"
+    }
+  ],
+  "captures": [
+    {
+      "endpoint": "/api/local-hybrid-chat",
+      "runtime_mode": "local_no_cloud",
+      "question": "Ngày 30/4/1975 xảy ra sự kiện gì?",
+      "http_status": 200,
+      "answer_present": true,
+      "citation_count": 1,
+      "wall_latency_ms": 318.3,
+      "debug": {
+        "data_profile": "stage20g2_candidate",
+        "served_by": "persistent_service",
+        "cloud_api_calls": 0,
+        "cloud_llm_calls": 0,
+        "cloud_embedding_calls": 0
+      }
+    },
+    {
+      "endpoint": "/api/9router-fast-chat",
+      "runtime_mode": "api_9router_fast",
+      "question": "Chiến thắng Điện Biên Phủ 1954 có ý nghĩa gì?",
+      "http_status": 200,
+      "answer_present": true,
+      "citation_count": 1,
+      "wall_latency_ms": 7038.9,
+      "debug": {
+        "data_profile": "stage20g2_candidate",
+        "served_by": "persistent_service",
+        "cloud_api_calls": 1,
+        "cloud_llm_calls": 1,
+        "cloud_embedding_calls": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "audit_date": "2026-05-17T03:36:00+07:00",
+  "bm25": {
+    "file": "src/retrieval/bm25-index.ts",
+    "algorithm": "Okapi BM25",
+    "params": {"k1": 1.2, "b": 0.75},
+    "tokenizer": "BaselineTokenizer (NFKC, lowercase, strip punctuation, whitespace split)",
+    "indexed_field": "text_for_embedding",
+    "dual_index": true,
+    "event_docs": 427,
+    "synthesis_docs": 101
+  },
+  "vector": {
+    "model": "text-embedding-3-large",
+    "dimensions": 3072,
+    "storage": "InMemoryVectorStore (cosine similarity)",
+    "cache_files": ["cache/event_embeddings_10b.json", "cache/synthesis_embeddings_10b.json"],
+    "query_cache": "cache/query_embeddings_10b.json",
+    "api_at_runtime": "NEVER (cache only)"
+  },
+  "hybrid": {
+    "file": "src/retrieval/hybrid-search.ts",
+    "formula": "combined = α × norm(vector) + (1-α) × norm(bm25)",
+    "default_alpha": 0.6,
+    "normalization": "min-max to [0,1]",
+    "candidate_expansion": "topK × 3",
+    "fallback": "bm25OnlySearch when vector store null"
+  },
+  "rrf": {
+    "file": "src/retrieval/rrf-fusion.ts",
+    "algorithm": "Reciprocal Rank Fusion",
+    "k": 60,
+    "lanes": ["bm25_event", "bm25_synthesis", "vector_event", "vector_synthesis"],
+    "features": ["lane_weights", "bm25_event_preservation", "event_primary_boost"]
+  },
+  "orchestrator": {
+    "file": "src/retrieval/retrieval-orchestrator.ts",
+    "routing": "Based on target_indexes from query router",
+    "lane_topK": "ceil(topK × 1.5)",
+    "merge": "sort by combined_score"
+  },
+  "evidence_selection": {
+    "file": "src/evidence/evidence-selector.ts",
+    "roles": ["primary", "supporting", "contrast", "excluded"]
+  },
+  "reranking": {
+    "files": ["src/reranking/reranker.ts", "src/reranking/hard-negative-guard.ts"]
+  },
+  "answer_policy": {
+    "scope_guard": "src/routing/scope-guard.ts",
+    "capability": "src/policy/capability-classifier.ts",
+    "metadata_leak": "src/utils/answer-cleaner.ts"
+  },
+  "citation": {
+    "enricher_file": "src/generation/citation-enricher.ts",
+    "resolves_sources": true,
+    "ui_file": "public/app.js"
+  }
+}

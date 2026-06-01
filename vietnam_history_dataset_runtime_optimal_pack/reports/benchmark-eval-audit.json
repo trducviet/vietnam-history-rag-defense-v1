@@ -1,0 +1,21 @@
+{
+  "audit_date": "2026-05-17T03:36:00+07:00",
+  "benchmark_files": {
+    "qa_benchmark": {"path": "evaluation/qa_benchmark.jsonl", "records": 48, "has_gold_answer": true},
+    "retrieval_queries": {"path": "evaluation/retrieval_queries.jsonl", "records": 48, "has_target_ids": true},
+    "hard_negatives": {"path": "evaluation/hard_negatives.jsonl", "records": 98}
+  },
+  "demo_questions": {
+    "local": {"path": "demo/demo_questions_local.json", "count": 14, "categories": ["primary_demo", "gate_only", "fallback", "policy_guard", "comparison"]},
+    "public": {"path": "demo/public_demo_questions.json"},
+    "final_9h": {"path": "reports/demo-question-set-final-9h.json"}
+  },
+  "blind_tests": {
+    "generalization_v1": {"path": "blind_generalization_questions_v1.jsonl", "count": 115},
+    "capability_boundary_9i": {"path": "capability_boundary_questions_9i.jsonl"}
+  },
+  "eval_scripts_count": 12,
+  "total_check_scripts": 77,
+  "reports_count": 226,
+  "patch_history": ["Phase 8 (baseline)", "9A-9I (quality hardening)", "10A-10C (hybrid/vector)", "LOCAL_DEMO"]
+}

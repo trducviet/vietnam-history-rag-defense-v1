@@ -1,0 +1,50 @@
+{
+  "audit_date": "2026-05-17T03:36:00+07:00",
+  "total_docs": {
+    "events_runtime": 427,
+    "synthesis_runtime": 101,
+    "sources": 104,
+    "entity_links": 1779,
+    "synthesis_event_links": 521
+  },
+  "verification_status": {
+    "verified": 77,
+    "reviewed": 92,
+    "unverified": 258
+  },
+  "events_without_source_ids": 258,
+  "events_without_title": 0,
+  "events_weak_summary": 0,
+  "duplicate_titles": 0,
+  "non_canonical_in_runtime": 0,
+  "year_coverage_1930_1945": {
+    "1930": 6, "1931": 1, "1932": 1, "1935": 1, "1936": 1,
+    "1940": 4, "1941": 3, "1944": 1, "1945": 17,
+    "total": 35
+  },
+  "existing_topics_1930_1945": [
+    "Đảng CSVN thành lập (1930)",
+    "Xô Viết Nghệ Tĩnh (1930)",
+    "Khởi nghĩa Bắc Sơn (1940)",
+    "Khởi nghĩa Nam Kỳ (1940)",
+    "Việt Minh thành lập (1941)",
+    "HNTW lần thứ 8 (1941)",
+    "Cách mạng Tháng Tám (1945)",
+    "Tuyên ngôn Độc lập (1945)",
+    "Nạn đói 1945"
+  ],
+  "missing_topics_1930_1945": [
+    "HNTW 6, 7 (1939-1940) chi tiết",
+    "Phong trào dân chủ 1936-1939",
+    "Nhật chiếm Đông Dương chi tiết",
+    "Phong trào Đông Dương Đại hội",
+    "Nạn đói 1945 chi tiết",
+    "Chính phủ Trần Trọng Kim",
+    "Các cuộc khởi nghĩa lẻ 1930-1931"
+  ],
+  "overlap_risk": {
+    "high": ["Đảng CSVN thành lập", "Xô Viết Nghệ Tĩnh", "Việt Minh", "CMT8"],
+    "dedup_strategy_needed": true,
+    "recommendation": "Match by title+year+doc_type, use pack_id field"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "stage": "DATA_PACKS_STAGE_21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA",
+  "screenshot_runtime_mode": "local_no_cloud",
+  "screenshot_endpoint": "POST /api/local-hybrid-chat",
+  "screenshot_queries_run": 4,
+  "screenshots_created": 5,
+  "local_mode_cloud_api_calls": 0,
+  "local_mode_cloud_llm_calls": 0,
+  "local_mode_cloud_embedding_calls": 0,
+  "external_network_calls_for_capture": 0,
+  "cloud_mode_rerun_in_stage21": false,
+  "stage20g5_cloud_evidence_referenced_only": true,
+  "corpus_mutation": false,
+  "source_mutation": false,
+  "embedding_index_rebuilt": false,
+  "faiss_index_mutated": false,
+  "runtime_behavior_modified": false,
+  "defense_visible_copy_updated": true,
+  "screenshot_capture_script_added": true,
+  "secret_leak_detected": false,
+  "api_key_exposed_to_frontend": false,
+  "status": "PASS"
+}

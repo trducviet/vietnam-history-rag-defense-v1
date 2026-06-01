@@ -1,0 +1,46 @@
+{
+  "project": "Vietnam History RAG Chatbot",
+  "final_endpoint": "POST /api/local-hybrid-chat",
+  "final_health_endpoint": "GET /api/web-demo-health",
+  "final_runtime_files": [
+    "vietnam-history-chatbot/src/api/server.ts",
+    "scripts/web-demo/persistent-rag-runtime-service.py",
+    "scripts/data-pack/stage20g2-targeted-blind-holdout-gap-repair.py",
+    "scripts/data-pack/stage20f1-local-style-human-review-promotion-gate-no-cloud.py",
+    "scripts/data-pack/stage20f0-local-answer-naturalness-public-evidence-render-polish-no-cloud.py",
+    "scripts/data-pack/stage16-unified-canonical-corpus-v16.py"
+  ],
+  "final_frontend_files": [
+    "vietnam-history-chatbot/public/index.html",
+    "vietnam-history-chatbot/public/app.js",
+    "vietnam-history-chatbot/public/styles.css"
+  ],
+  "final_corpus_paths": [
+    "data_packs/human_gold/stage20g2_targeted_blind_holdout_gap_repair/corpus/stage20g2_targeted_gap_repair_corpus_candidate.jsonl"
+  ],
+  "final_index_paths": [
+    "data_packs/human_gold/stage20g2_targeted_blind_holdout_gap_repair/index/local_faiss.index",
+    "data_packs/human_gold/stage20g2_targeted_blind_holdout_gap_repair/cache/local_embedding_metadata.jsonl"
+  ],
+  "retrieval": "BM25 + local query embedding + FAISS + RRF k=30",
+  "answer_generation": "Stage20G2 local templates/guards in local_no_cloud; 9Router final answer generation in api_9router_fast",
+  "answer_guards": [
+    "generalized answer quality guard",
+    "date/evidence guard",
+    "metadata cleaning",
+    "source/citation guard"
+  ],
+  "no_cloud_status": "PASS",
+  "known_limitations": [
+    "cold-start warmup required for local embedding/index initialization",
+    "9Router answer generation latency is provider-dependent",
+    "not production-ready",
+    "benchmarked questions do not certify every free-form query",
+    "controlled demo recommended"
+  ],
+  "default_profile": "stage20g2_candidate",
+  "optional_cloud_endpoint": "POST /api/9router-fast-chat",
+  "clean_release_package": "release/vietnam-history-rag-defense-v1",
+  "release_only_flag": "RAG_RELEASE_PROFILE_ONLY=true",
+  "last_verified_stage": "DATA_PACKS_STAGE_22A_FINAL_RELEASE_PACKAGE_AND_SAFE_ARCHIVE_PREP"
+}

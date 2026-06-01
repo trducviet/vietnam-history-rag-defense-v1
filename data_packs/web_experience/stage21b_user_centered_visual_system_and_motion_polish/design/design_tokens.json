@@ -1,0 +1,39 @@
+{
+  "stage": "DATA_PACKS_STAGE_21B_USER_CENTERED_VISUAL_SYSTEM_AND_MOTION_POLISH",
+  "product_name": "Su Viet",
+  "concept": "digital archival reading room",
+  "colors": {
+    "paper": "#F6F3EC",
+    "surface": "#FFFEFA",
+    "ink": "#17242D",
+    "muted": "#66747D",
+    "heritage": "#91362F",
+    "jade": "#22554A",
+    "citation": "#276487",
+    "gold": "#B78738"
+  },
+  "typography": {
+    "body": {
+      "family": "Be Vietnam Pro",
+      "source": "self-hosted WOFF2",
+      "weights": [400, 500, 600, 700],
+      "vietnamese_support": true
+    },
+    "display": {
+      "family": "Literata",
+      "source": "self-hosted WOFF2",
+      "weights": [600, 700],
+      "vietnamese_support": true
+    }
+  },
+  "shape": {
+    "radius_px": 8
+  },
+  "motion": {
+    "fast_ms": 160,
+    "standard_ms": 210,
+    "reduced_motion_supported": true
+  },
+  "responsive_viewports": ["1440x1024", "1024x900", "390x844"],
+  "runtime_behavior_changed": false
+}

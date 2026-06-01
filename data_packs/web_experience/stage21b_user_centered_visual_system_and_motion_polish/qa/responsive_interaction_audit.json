@@ -1,0 +1,12 @@
+{
+  "mobileAudit": {
+    "horizontalOverflow": false,
+    "composerVisible": true,
+    "sourceDrawerClosedInitially": true
+  },
+  "drawerAudit": {
+    "sourceDrawerOpen": true,
+    "backdropOpen": true,
+    "citationCards": 1
+  }
+}

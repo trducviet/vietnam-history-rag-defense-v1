@@ -1,0 +1,69 @@
+{
+  "stage": "DATA_PACKS_STAGE_21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA",
+  "generated_at": "2026-05-27T06:11:37+07:00",
+  "status": "21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA_PASSED_READY_FOR_DEFENSE",
+  "artifact_root": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa",
+  "baseline": {
+    "stage": "DATA_PACKS_STAGE_20G5_PROMOTE_STAGE20G4_DEFAULT_AND_FINAL_DUAL_MODE_QA",
+    "default_profile": "stage20g2_candidate",
+    "report": "data_packs/reports/STAGE_20G5_PROMOTE_STAGE20G4_DEFAULT_AND_FINAL_DUAL_MODE_QA_REPORT.md"
+  },
+  "outputs": {
+    "intake_and_plan": [
+      "upstream_intake.json",
+      "plan/stage21_execution_plan.md",
+      "plan/stage21_execution_plan.json"
+    ],
+    "screenshots": [
+      "screenshots/01_local_home_desktop.png",
+      "screenshots/02_local_timeline_answer_sources_desktop.png",
+      "screenshots/03_local_invalid_date_guard_desktop.png",
+      "screenshots/04_local_oos_guard_desktop.png",
+      "screenshots/05_local_exact_date_sources_mobile.png",
+      "screenshots/screenshot_inventory.json"
+    ],
+    "qa": [
+      "qa/screenshot_query_runtime_capture.jsonl",
+      "qa/local_no_cloud_screenshot_qa_summary.json",
+      "qa/ui_visible_text_audit.json",
+      "qa/final_endpoint_validation.json"
+    ],
+    "defense_package": [
+      "defense_package/DEFENSE_DEMO_SCRIPT.md",
+      "defense_package/DEFENSE_METRICS_ONE_PAGE.md",
+      "defense_package/DEFENSE_CLAIM_BOUNDARY.md",
+      "defense_package/DEFENSE_QA_EVIDENCE_INDEX.md",
+      "defense_package/DEFENSE_SCREENSHOT_GUIDE.md"
+    ],
+    "evidence": [
+      "evidence/stage20g5_evidence_index.md",
+      "evidence/stage20g5_evidence_index.json"
+    ],
+    "governance_and_risk": [
+      "governance/stage21_no_cloud_screenshot_governance_audit.json",
+      "secrets_audit/stage21_secret_audit.json",
+      "warnings/stage21_warning_register.json",
+      "risks/stage21_risk_register.json",
+      "rollback/rollback_instructions.md"
+    ]
+  },
+  "top_level_reports": [
+    "data_packs/reports/STAGE_21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA_REPORT.md",
+    "data_packs/reports/STAGE_21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA_REPORT.json"
+  ],
+  "final_index_files": [
+    "final/FINAL_DEFENSE_PACKAGE_INDEX.md",
+    "final/FINAL_SCREENSHOT_QA_INDEX.md",
+    "final/FINAL_CLAIM_BOUNDARY.md",
+    "final/FINAL_QA_CAPTURE_INDEX.md",
+    "final/README_FINAL.md",
+    "final/FINAL_REPORTS_INDEX.md",
+    "final/final_reports_index.json",
+    "final/final_system_state.json"
+  ],
+  "code_and_ui_files": [
+    "scripts/web-demo/stage21-final-defense-screenshot-capture.mjs",
+    "vietnam-history-chatbot/public/index.html"
+  ],
+  "governance_status": "PASS"
+}

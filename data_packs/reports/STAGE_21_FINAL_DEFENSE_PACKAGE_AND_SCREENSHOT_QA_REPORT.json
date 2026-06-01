@@ -1,0 +1,71 @@
+{
+  "stage": "DATA_PACKS_STAGE_21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA",
+  "generated_at": "2026-05-27T06:11:37+07:00",
+  "status": "21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA_PASSED_READY_FOR_DEFENSE",
+  "upstream_stage": "DATA_PACKS_STAGE_20G5_PROMOTE_STAGE20G4_DEFAULT_AND_FINAL_DUAL_MODE_QA",
+  "upstream_status": "20G5_PROMOTION_PASSED_READY_FOR_FINAL_DEMO",
+  "default_profile": "stage20g2_candidate",
+  "primary_defense_endpoint": "POST /api/local-hybrid-chat",
+  "optional_cloud_endpoint": "POST /api/9router-fast-chat",
+  "health_endpoint": "GET /api/web-demo-health",
+  "defense_package_created": true,
+  "defense_visible_copy_aligned_to_current_default": true,
+  "runtime_behavior_modified": false,
+  "screenshots": {
+    "created": true,
+    "count": 5,
+    "desktop_count": 4,
+    "mobile_count": 1,
+    "runtime_mode": "local_no_cloud",
+    "inventory_path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/screenshots/screenshot_inventory.json"
+  },
+  "local_screenshot_qa": {
+    "cases_run": 4,
+    "runtime_errors": 0,
+    "citations_returned_case_count": 2,
+    "avg_request_wall_latency_ms": 124.2,
+    "cloud_api_calls": 0,
+    "cloud_llm_calls": 0,
+    "cloud_embedding_calls": 0,
+    "profile_observed": "stage20g2_candidate",
+    "served_by": "persistent_service",
+    "stale_stage15_visible": false,
+    "stale_latency_visible": false,
+    "status": "PASS"
+  },
+  "stage20g5_baseline_metrics": {
+    "local_cases": 79,
+    "local_avg_score_0_10": 10.0,
+    "local_min_score_0_10": 10.0,
+    "local_issue_count": 0,
+    "local_avg_latency_ms": 135.1,
+    "local_p95_latency_ms": 235.8,
+    "local_cloud_calls": 0,
+    "cloud_cases": 32,
+    "cloud_avg_score_0_10": 10.0,
+    "cloud_min_score_0_10": 10.0,
+    "cloud_issue_count": 0,
+    "cloud_avg_latency_ms": 4391.7,
+    "cloud_p95_latency_ms": 6656.3,
+    "cloud_api_calls": 32,
+    "cloud_llm_calls": 32,
+    "cloud_embedding_calls": 0
+  },
+  "governance": {
+    "screenshot_cloud_mode_rerun": false,
+    "corpus_mutation": false,
+    "source_mutation": false,
+    "embedding_index_rebuilt": false,
+    "faiss_index_mutated": false,
+    "secret_leak_detected": false,
+    "api_key_exposed_to_frontend": false,
+    "status": "PASS"
+  },
+  "warnings": [
+    "Metrics apply to executed QA gates and controlled screenshots, not every possible free-form question.",
+    "API-fast/cloud latency remains higher than local because Stage20G5 cloud responses invoke 9Router final generation.",
+    "Historical TypeScript script build errors recorded by Stage20G5 remain outside this screenshot-package change."
+  ],
+  "blockers": [],
+  "next_recommended_stage": "DEFENSE_SLIDE_AND_SCRIPT_ASSEMBLY_FROM_STAGE21_PACKAGE"
+}

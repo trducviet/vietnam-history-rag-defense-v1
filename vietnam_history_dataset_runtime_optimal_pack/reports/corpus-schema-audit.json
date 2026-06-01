@@ -1,0 +1,67 @@
+{
+  "audit_date": "2026-05-17T03:36:00+07:00",
+  "schemas": {
+    "event_runtime": {
+      "file": "corpus/runtime/events_indexable.jsonl",
+      "required_fields": ["doc_id", "doc_source", "doc_kind", "title", "summary", "text_for_embedding", "year", "end_year", "period_id", "period_label", "doc_type", "event_status", "verification_status", "significance_level", "person_ids", "people_labels", "place_ids", "place_labels", "organization_ids", "organization_labels", "rag_cluster", "related_event_ids", "source_ids", "canonical"],
+      "optional_enriched_fields": ["retrieval_keywords_vi", "aliases", "hard_negative_ids", "related_record_ids", "benchmark_role", "classification", "semantic_features"],
+      "id_field": "doc_id",
+      "id_format": "EVT_NNNN",
+      "content_fields": ["title", "summary", "text_for_embedding"],
+      "citation_fields": ["source_ids"],
+      "time_fields": ["year", "end_year", "period_id", "period_label"],
+      "code_critical_fields": ["doc_id", "doc_source", "title", "text_for_embedding", "canonical", "year", "source_ids", "verification_status"]
+    },
+    "synthesis_runtime": {
+      "file": "corpus/runtime/synthesis_indexable.jsonl",
+      "id_field": "doc_id",
+      "id_format": "SYN_*",
+      "extra_fields": ["linked_event_ids", "linked_people_labels", "linked_place_labels", "focus_question_examples", "retrieval", "evidence", "quality", "recommended_question_types"],
+      "content_fields": ["title", "summary_short", "summary_long", "text_for_embedding"]
+    },
+    "event_full_corpus": {
+      "file": "corpus/events.jsonl",
+      "id_field": "record_id",
+      "nested_objects": ["time", "historical_context", "classification", "actors", "places", "retrieval", "evidence", "quality", "benchmark", "audit", "legacy"],
+      "note": "Rich nested schema, used as enrichment source only"
+    },
+    "source": {
+      "file": "corpus/sources.jsonl",
+      "id_field": "source_id",
+      "required_fields": ["source_id", "title"],
+      "optional_fields": ["publisher", "source_type", "language", "reliability_level", "url", "scope_note"]
+    },
+    "qa_benchmark": {
+      "file": "evaluation/qa_benchmark.jsonl",
+      "required_fields": ["query_id", "question", "question_type", "difficulty", "expected_record_ids", "acceptable_record_ids", "hard_negative_ids", "gold_answer", "language", "notes"]
+    },
+    "retrieval_query": {
+      "file": "evaluation/retrieval_queries.jsonl",
+      "required_fields": ["query_id", "query", "query_type", "difficulty", "target_record_ids", "acceptable_record_ids", "hard_negative_ids", "language", "notes"]
+    },
+    "hard_negative": {
+      "file": "evaluation/hard_negatives.jsonl",
+      "required_fields": ["query_id", "anchor_record_ids", "negative_record_id", "reason", "question"]
+    }
+  },
+  "quality_assessment": {
+    "id_systems": {
+      "event_runtime": "doc_id (EVT_NNNN)",
+      "event_full": "record_id (EVT_NNNN)",
+      "synthesis": "doc_id (SYN_*)",
+      "source": "source_id (SRC_NNNN)",
+      "entity": "entity_id (PER/PLC/ORG_NNNN)",
+      "query": "query_id (Q_NNNN)"
+    },
+    "verification_status": {"verified": 77, "reviewed": 92, "unverified": 258},
+    "events_without_source_ids": 258,
+    "events_without_title": 0,
+    "events_without_summary": 0,
+    "duplicate_titles": 0,
+    "all_canonical": true,
+    "title_only_risk": "low",
+    "citation_gap_risk": "high",
+    "duplicate_risk": "low",
+    "type_confusion_risk": "low"
+  }
+}

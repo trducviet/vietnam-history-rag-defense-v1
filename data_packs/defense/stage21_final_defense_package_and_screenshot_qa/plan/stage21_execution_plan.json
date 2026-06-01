@@ -1,0 +1,30 @@
+{
+  "stage": "DATA_PACKS_STAGE_21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA",
+  "goal": "Package Stage20G5 for controlled defense and capture local no-cloud UI evidence.",
+  "phases": [
+    "upstream_evidence_intake",
+    "defense_visible_copy_alignment",
+    "local_runtime_sanity_check",
+    "desktop_and_mobile_screenshot_capture",
+    "defense_documents_and_evidence_index",
+    "governance_and_secret_audit",
+    "report_and_manifest"
+  ],
+  "screenshot_cases": [
+    "home",
+    "year_timeline_with_sources",
+    "invalid_date_guard",
+    "out_of_scope_guard",
+    "exact_date_mobile_sources"
+  ],
+  "screenshot_runtime_mode": "local_no_cloud",
+  "cloud_mode_rerun": false,
+  "behavior_change_allowed": false,
+  "acceptance": {
+    "screenshot_count_minimum": 5,
+    "local_capture_cases_minimum": 4,
+    "local_cloud_calls_required": 0,
+    "runtime_error_count_required": 0,
+    "stale_visible_stage_label_allowed": false
+  }
+}

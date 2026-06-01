@@ -1,0 +1,1072 @@
+[
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/defense_package/DEFENSE_CLAIM_BOUNDARY.md",
+    "bytes": 1051,
+    "sha256": "f0bd78175f5bd3485734c6f43a8165d136f58c96a8a91946604d47051ab91d4e"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/defense_package/DEFENSE_DEMO_SCRIPT.md",
+    "bytes": 2124,
+    "sha256": "6736d567a9a60636595e6004992fc2dd549a2ef3bcd68a951103baa7733a3a1f"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/defense_package/DEFENSE_METRICS_ONE_PAGE.md",
+    "bytes": 1294,
+    "sha256": "5bacd4041617520191234d7c844b4e4adf3d0f160ce060ae9364ec2039766130"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/defense_package/DEFENSE_QA_EVIDENCE_INDEX.md",
+    "bytes": 1331,
+    "sha256": "cef86cedb9f86943906b4befe94419e429e9a273924e6c5de59c971705c5406c"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/defense_package/DEFENSE_SCREENSHOT_GUIDE.md",
+    "bytes": 959,
+    "sha256": "27f479ea5cb1e4e850fdcd30b9d1ede5baeff4cb337d4b9b5313071e1f53e413"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/evidence/stage20g5_evidence_index.json",
+    "bytes": 1472,
+    "sha256": "db82fcfba9827c09108de8f4625d89761ae39df65bbbba731cd4d3a4cb8f7c78"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/evidence/stage20g5_evidence_index.md",
+    "bytes": 2312,
+    "sha256": "6bbace73f657c32f4fd10de628d6fc69bd6da51bcdf95a94658fbe7d774e3a37"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/governance/stage21_no_cloud_screenshot_governance_audit.json",
+    "bytes": 823,
+    "sha256": "487c9325e9489633f69b8805d48354ff09000bc5d10b455af450fdd0220f3d87"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/manifests/stage21_manifest.json",
+    "bytes": 2687,
+    "sha256": "5aadc16d5354312e5aaceaf4194b1040994bf3e5798a18cd3aea5b3ab3ec471e"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/plan/stage21_execution_plan.json",
+    "bytes": 934,
+    "sha256": "8d68947b388c9af72cceff61eaf41532d585ee7b6b96afc65d0b3bc4a7141166"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/plan/stage21_execution_plan.md",
+    "bytes": 2660,
+    "sha256": "42930d1cc8bb47c91e9a5d34777b2f907f444d99281650cd5849f270be9dd2d5"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/qa/final_endpoint_validation.json",
+    "bytes": 503,
+    "sha256": "6029bcfe98c7e0c69a3c96865baf4345f42afb2a21aa7a08cca27ee701c4bf11"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/qa/local_no_cloud_screenshot_qa_summary.json",
+    "bytes": 1064,
+    "sha256": "0b28cd77a2b1f0af3c36e51c06a8c448f5239b2688513d4d9d70d7bc5fdbffee"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/qa/screenshot_query_runtime_capture.jsonl",
+    "bytes": 6429,
+    "sha256": "677cc585c24a32a9ab77f8a544e8700ee261bd04c1a0d07e15cd12e00ba1ba49"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/qa/ui_visible_text_audit.json",
+    "bytes": 606,
+    "sha256": "13346912a2565f58f732bd13fc2a1a2f205d8b2dd4f36f41e8e97e9cac34abc1"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/reports/report_pointer.md",
+    "bytes": 360,
+    "sha256": "57524458fdd6b0fbeaf1d08758b68bb184c78e0df4a72bfe977166c3d49343c7"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/risks/stage21_risk_register.json",
+    "bytes": 988,
+    "sha256": "9dfc2864b3e35dac72c63ee9d0c4944ac82f8118e7a2230ec6c2ec2c9ede66b6"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/rollback/rollback_instructions.md",
+    "bytes": 903,
+    "sha256": "b3336a9a89aeec8ba952291752dfc2248854290411667eaed3fcec0d7381cf2a"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/screenshots/01_local_home_desktop.png",
+    "bytes": 248656,
+    "sha256": "7e79ca60a6cac05838bf0c641e4e62bdef40304854c5d4acfa3e52d37707f612"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/screenshots/02_local_timeline_answer_sources_desktop.png",
+    "bytes": 283256,
+    "sha256": "ecaffbcf69b011e122b4515d028a3676b63cc9b0c4be980d8dfcd4e33e888bbf"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/screenshots/03_local_invalid_date_guard_desktop.png",
+    "bytes": 226332,
+    "sha256": "81ea93a6f65c1d902796d4c5ef22bc5102e8a8c1477f75f8c8eb6f5edcc37d15"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/screenshots/04_local_oos_guard_desktop.png",
+    "bytes": 231627,
+    "sha256": "3999f1197afdafc0c03652323510315ffcc5cf456069c5893dc8a9d69a2a41c3"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/screenshots/05_local_exact_date_sources_mobile.png",
+    "bytes": 114107,
+    "sha256": "5a85879f3e7124946431e14a473fa9d60acfe6ee4f097e450f3098b43b0c50ca"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/screenshots/screenshot_inventory.json",
+    "bytes": 1088,
+    "sha256": "1a7bd1d0d24b71d83d1f95005544419c2d99d034f9e3f7736fd17b75ce9f7d99"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/secrets_audit/stage21_secret_audit.json",
+    "bytes": 706,
+    "sha256": "3d62c4cd565d64cf546470482fa0c63b5ed2ddcf48c280688c34e4b4c30ac7f9"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/upstream_intake.json",
+    "bytes": 650,
+    "sha256": "a9587346f735c0c9aaa70be9d4ad5783623a32a2da5c69565911c6cb93951bee"
+  },
+  {
+    "path": "data_packs/defense/stage21_final_defense_package_and_screenshot_qa/warnings/stage21_warning_register.json",
+    "bytes": 832,
+    "sha256": "0d491da0e3d5e7f8a53f7c7f430edfcabdbcc3d9ae293a49f81e7c1a405259cd"
+  },
+  {
+    "path": "data_packs/human_gold/stage20g2_targeted_blind_holdout_gap_repair/cache/local_embeddings.float32.npy",
+    "bytes": 3222656,
+    "sha256": "17c57622c085d7df9a863ee43e05ae9829b087d0566352a26ae1c024969b7f0c"
+  },
+  {
+    "path": "data_packs/human_gold/stage20g2_targeted_blind_holdout_gap_repair/cache/local_embedding_metadata.jsonl",
+    "bytes": 462991,
+    "sha256": "72c24b5e3b9476d81ba2bbfbd4f2453edda7635eea6f7760f61765fa2826cf16"
+  },
+  {
+    "path": "data_packs/human_gold/stage20g2_targeted_blind_holdout_gap_repair/corpus/stage20g2_candidate_corpus_summary.json",
+    "bytes": 1551,
+    "sha256": "ae051fb783a01bcb6085ac1e7999285a171efe0f60eed307474d80b1835c5b06"
+  },
+  {
+    "path": "data_packs/human_gold/stage20g2_targeted_blind_holdout_gap_repair/corpus/stage20g2_targeted_gap_repair_corpus_candidate.jsonl",
+    "bytes": 4895603,
+    "sha256": "a1c7e923a939db1c657c0235bd4dad6cb36d8971e911e551c57fc123ea6b0214"
+  },
+  {
+    "path": "data_packs/human_gold/stage20g2_targeted_blind_holdout_gap_repair/index/local_faiss.index",
+    "bytes": 3222573,
+    "sha256": "9a9fe22ad5a95fc75cf0b44bcf8cd211990c3f5c64734149d5ada18ee26fcc41"
+  },
+  {
+    "path": "data_packs/human_gold/stage20g2_targeted_blind_holdout_gap_repair/index/local_faiss_index_build_summary.json",
+    "bytes": 653,
+    "sha256": "dbca852158cda9d6848f5059b23b36a23ecf6225b3ca6021b5f956dc0283cb3e"
+  },
+  {
+    "path": "data_packs/reports/STAGE_20G5_PROMOTE_STAGE20G4_DEFAULT_AND_FINAL_DUAL_MODE_QA_REPORT.json",
+    "bytes": 3877,
+    "sha256": "602efbf45bb97319a9f64c3ad9904f5973d7a9d5205009c649ff7ea36b1a64ee"
+  },
+  {
+    "path": "data_packs/reports/STAGE_20G5_PROMOTE_STAGE20G4_DEFAULT_AND_FINAL_DUAL_MODE_QA_REPORT.md",
+    "bytes": 2118,
+    "sha256": "09c8f03cad1ab626e7aa7484161fdc4c31d49892a1e831fdca51cfea5fec33d1"
+  },
+  {
+    "path": "data_packs/reports/STAGE_21B_USER_CENTERED_VISUAL_SYSTEM_AND_MOTION_POLISH_REPORT.json",
+    "bytes": 2265,
+    "sha256": "3b8b78833fefcab09875a60a1724c8d984c3efefaedf36f1a0f5b17a20d560ed"
+  },
+  {
+    "path": "data_packs/reports/STAGE_21B_USER_CENTERED_VISUAL_SYSTEM_AND_MOTION_POLISH_REPORT.md",
+    "bytes": 5901,
+    "sha256": "108dcc4f369c0c9db76cf7ad6bbedc25dd0add458da43de9d5dacda76177ba28"
+  },
+  {
+    "path": "data_packs/reports/STAGE_21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA_REPORT.json",
+    "bytes": 2712,
+    "sha256": "666343a000fe2805abe17390bac324e3eeed22864d64962f7fa04f05750fddf3"
+  },
+  {
+    "path": "data_packs/reports/STAGE_21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA_REPORT.md",
+    "bytes": 6506,
+    "sha256": "f21ea815e2ee38a1e3bc05b383a020cc7b57295e70dc864b2089b5677c7479cf"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/assets/archive-reading-room-stage21b.png",
+    "bytes": 1860452,
+    "sha256": "dd4e7ef694e039f064e2d3faef416f6c1388598ea1493792f7c1275b54e471dc"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/assets/asset_provenance.json",
+    "bytes": 794,
+    "sha256": "0bdf71768c694f9e7d21d6fefc98746c4195134f8a6941e58ebe757dde334246"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/design/design_tokens.json",
+    "bytes": 948,
+    "sha256": "b6f9b511b61781a2cb22c537ce7bbd54ae02ccdd333fadb5c31971f110a21375"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/design/motion_and_accessibility_policy.md",
+    "bytes": 964,
+    "sha256": "c208e0222b2d89d3eda5cdd8d89f391dbf08da852419a290da6569d441093efc"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/design/WEB_DESIGN_SYSTEM.md",
+    "bytes": 4036,
+    "sha256": "3e82150e0464c5fd81c59da9fbdce519e5ed408c07f5e90c5dc6c7d56c05dc25"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/governance/runtime_boundary_audit.json",
+    "bytes": 1248,
+    "sha256": "375ce9e621a7c675e4ce58a6c257fe15c726cc474f5ee1507a3da2eadf38c5fc"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/qa/cloud_answer_ui_audit.json",
+    "bytes": 122,
+    "sha256": "b5e3bd9eb3a26f8a1ee6cbef01070907c7354463f02d5fce1c737fcdbe942e76"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/qa/cloud_live_supplemental_smoke.json",
+    "bytes": 1054,
+    "sha256": "6512879d34085c927cd38dfd93845fb5e15a03477587096e8bb921fe7114fbd7"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/qa/cloud_unavailable_ui_audit.json",
+    "bytes": 76,
+    "sha256": "0360bd5719073dee7ce8720c88719fe745f302d79247650c7657f4c0cfc26bc0"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/qa/reduced_motion_audit.json",
+    "bytes": 68,
+    "sha256": "97af111d381500f7cfa68aad0232d843fc7012141a8f228087c0575ffa49a0e0"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/qa/responsive_interaction_audit.json",
+    "bytes": 232,
+    "sha256": "e24df8df01d2b4ce720b397303088631172a0507d3f891c13891871686da9ee9"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/qa/runtime_mode_smoke.json",
+    "bytes": 930,
+    "sha256": "561472a86982edcb050fe001b9945a89887e31dd5e963cf2f7e58e195164fa98"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/qa/ui_qa_summary.json",
+    "bytes": 1449,
+    "sha256": "71a427019f5d077c4221e0b120f78486eda1c86f67d47caff2d8339e24b72796"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/qa/visible_design_asset_audit.json",
+    "bytes": 349,
+    "sha256": "3dd41ba109903341bf32df80d983ee9ec9b18bdc77dd49412158fc639db72535"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/screenshots/01_home_desktop.png",
+    "bytes": 479562,
+    "sha256": "2c04b12a647be78d1e0c36f099e88f231a5fedca5d07266d01aa82d080ec922e"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/screenshots/02_local_answer_sources_desktop.png",
+    "bytes": 281261,
+    "sha256": "dd6aae81ec0789182d49b3be98820304c2a00fe14b801e6d04326e8df296b17c"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/screenshots/03_cloud_mode_disclosure_desktop.png",
+    "bytes": 480466,
+    "sha256": "a95ada0fdc5b3b05de4f10c0dac3f52c9a29b865112404e55296b1c3f578cf55"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/screenshots/04_home_tablet.png",
+    "bytes": 413220,
+    "sha256": "4c508ea234f91c7ca35be28bd8a323309286bbf1a34aa178583ae5f6f3f31cab"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/screenshots/05_home_mobile.png",
+    "bytes": 225514,
+    "sha256": "ae9c0ee9ca43c372c1a55b80a17554b3aa17ea9c6eab982f790fbb8193d2d7bd"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/screenshots/06_source_drawer_mobile.png",
+    "bytes": 68323,
+    "sha256": "58f184014195d3acdd006b50d7c15bf5d888c9583fb2c164c2fd71651021ec5d"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/screenshots/07_cloud_answer_sources_desktop.png",
+    "bytes": 193058,
+    "sha256": "f242380a60044d33a8ee8be596937f56656955bf0f69477e3d02aaf745fef147"
+  },
+  {
+    "path": "data_packs/web_experience/stage21b_user_centered_visual_system_and_motion_polish/screenshots/screenshot_inventory.json",
+    "bytes": 2084,
+    "sha256": "99b5545fdaad432556ca510fa1ff336d9158db37eb16753d38fc672d74e6aeff"
+  },
+  {
+    "path": "final/DO_NOT_MOVE_OR_DELETE.md",
+    "bytes": 2273,
+    "sha256": "993305ebf2075f4d115ddb7902cd1780ebb4066d429a29676ea8987125ac9033"
+  },
+  {
+    "path": "final/FINAL_CLAIM_BOUNDARY.md",
+    "bytes": 1385,
+    "sha256": "409ec13eb04d3b662ee2500a672024744126fb3eda5b92ae49fc348e9efc48fc"
+  },
+  {
+    "path": "final/FINAL_DATA_INDEX_MAP.md",
+    "bytes": 6439,
+    "sha256": "05bdfb13e4965c891e8114d1e7ca86377d8560b8d8002c99c42307736a649ce5"
+  },
+  {
+    "path": "final/FINAL_DEFENSE_PACKAGE_INDEX.md",
+    "bytes": 1747,
+    "sha256": "9a41b7d8cc8567d8a5dade947e4e0cd67dbf21cbb0edbae4511388bb53cf4779"
+  },
+  {
+    "path": "final/FINAL_DEMO_RUNBOOK.md",
+    "bytes": 8230,
+    "sha256": "9e65786d81133d412ae48c331f994db384ff59f2842cc89dd1c4dee964227ee9"
+  },
+  {
+    "path": "final/FINAL_RELEASE_ACCEPTANCE.md",
+    "bytes": 1273,
+    "sha256": "c106f00d38dcaf9c625715c43027d30f5e3345be4932470536a1206c246dc068"
+  },
+  {
+    "path": "final/FINAL_RELEASE_DEMO_RUNBOOK.md",
+    "bytes": 844,
+    "sha256": "f6172f51de5ea69a6acb97a8109a559c834c956c1bcd7d6a01fe51271d88925e"
+  },
+  {
+    "path": "final/FINAL_RELEASE_PACKAGE.md",
+    "bytes": 2275,
+    "sha256": "6a744051cbca40c805786738ce217d9ebb55966ef20d8800865ca9412e4b389e"
+  },
+  {
+    "path": "final/FINAL_RELEASE_SYSTEM_STATE.md",
+    "bytes": 2306,
+    "sha256": "3efa383014a46ad84578c4115ca704bb1e7ef046de41c662bb9cd263474592ee"
+  },
+  {
+    "path": "final/final_reports_index.json",
+    "bytes": 3443,
+    "sha256": "8ef6b60e6012ccdb682876835c07253e1f96abd499778e91ed8578eb8b0c61a5"
+  },
+  {
+    "path": "final/FINAL_REPORTS_INDEX.md",
+    "bytes": 2894,
+    "sha256": "bd1945753046e146ab12f610c21a14d597ac79c1f891d21b980fea7f888696f0"
+  },
+  {
+    "path": "final/FINAL_SCREENSHOT_QA_INDEX.md",
+    "bytes": 2291,
+    "sha256": "a840717530432388198581c6f4e2aaad7afdbb122efe94293f490ff95742cdfe"
+  },
+  {
+    "path": "final/final_system_state.json",
+    "bytes": 2180,
+    "sha256": "bb0daf8e11f0203feee9f3f0e4004e0e16de1b792a05f5f968de92f0d94f98d9"
+  },
+  {
+    "path": "final/FINAL_SYSTEM_STATE.md",
+    "bytes": 8643,
+    "sha256": "6a52f0e13224bd60a91d9cdb9bb381e19ae5092c1d6f6cc5e3717d2052fef2bd"
+  },
+  {
+    "path": "final/FINAL_WEB_DEMO_MAP.md",
+    "bytes": 1890,
+    "sha256": "a74de33c6e7a46065f66ffaca2280b6261305aaf87e2435808444f4ad0bf06c5"
+  },
+  {
+    "path": "final/README_FINAL.md",
+    "bytes": 4437,
+    "sha256": "fde0e6d63fc911e9c84f28226e1357a19de74b4caf022f1c899f90beaefd1242"
+  },
+  {
+    "path": "final/WEB_DESIGN_SYSTEM.md",
+    "bytes": 994,
+    "sha256": "d3a17f56e02414471830bea9640bce75d8185c24c71a1b28b9754eedf1366311"
+  },
+  {
+    "path": "README.md",
+    "bytes": 2089,
+    "sha256": "9bd4b38150f7644845f7f61efd962778b0c366784d8c4ccdb866cc861f2ea759"
+  },
+  {
+    "path": "scripts/data-pack/stage16-unified-canonical-corpus-v16.py",
+    "bytes": 81047,
+    "sha256": "c0c1565957cabcb96a96fc16e1bd939d033ae8b6437cee0cd11d30beded3dc98"
+  },
+  {
+    "path": "scripts/data-pack/stage20f0-local-answer-naturalness-public-evidence-render-polish-no-cloud.py",
+    "bytes": 21386,
+    "sha256": "f5e317283bdfab0f7a800902738e96cddd087ffa8c4f0cd00586ee3ec7a1d00a"
+  },
+  {
+    "path": "scripts/data-pack/stage20f1-local-style-human-review-promotion-gate-no-cloud.py",
+    "bytes": 22656,
+    "sha256": "03adf4c757bf43f33a3cad60f9e648a97ff32c4afd5e145662bb4d388072ea12"
+  },
+  {
+    "path": "scripts/data-pack/stage20g2-targeted-blind-holdout-gap-repair.py",
+    "bytes": 105814,
+    "sha256": "43ac464998f8c5d6417a52bcdc7462d027026f36508bf28eb6c859ea3c8c1d95"
+  },
+  {
+    "path": "scripts/release/stage22a-final-release-package-qa.mjs",
+    "bytes": 11688,
+    "sha256": "abe2bb87b42dda0331bb9f77eb1a92a7e67e163e6d07d27097578f95d88679f3"
+  },
+  {
+    "path": "scripts/web-demo/persistent-rag-runtime-service.py",
+    "bytes": 256849,
+    "sha256": "e181cda1efc478668084b30ece77f233830a15c78e28852c4377e7a37da885ac"
+  },
+  {
+    "path": "scripts/web-demo/start-release-service.py",
+    "bytes": 687,
+    "sha256": "1277f44c58fb87f4fff99a82c0addd8abf5a364506efc305b0a33c1f707303e1"
+  },
+  {
+    "path": "vietnam-history-chatbot/.env.example",
+    "bytes": 628,
+    "sha256": "ba80f2c7d823222a7af0191e6b17443cac3f4329357975fd4ad896a0c779f6de"
+  },
+  {
+    "path": "vietnam-history-chatbot/package-lock.json",
+    "bytes": 62116,
+    "sha256": "3e3ccf0f696d7b6df0c7a48b90b481848626d74f7e0031cd28d1348105eab647"
+  },
+  {
+    "path": "vietnam-history-chatbot/package.json",
+    "bytes": 754,
+    "sha256": "818c7249649051790db67473f36b3d4f4ad721815340d3b63e98a811ed0c5978"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/app.js",
+    "bytes": 29489,
+    "sha256": "6aeeb0b5f5e323ef2cd4c5507dfd213aad870f63108970b3a02739fb765584f6"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/assets/fonts/be-vietnam-pro-400-latin.woff2",
+    "bytes": 21168,
+    "sha256": "03d1b589cff172e1a670b3573e731d3380bc326f80cf83b0d3504e3188e2e074"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/assets/fonts/be-vietnam-pro-400-vietnamese.woff2",
+    "bytes": 11532,
+    "sha256": "dc085e2fba3414e5c5bf1e6172f921a9f81c5859946a4ed3d63c1e470d96a9e2"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/assets/fonts/be-vietnam-pro-500-latin.woff2",
+    "bytes": 21892,
+    "sha256": "b621f77d35f777023aa11ca524462d511b4b28a813adbc0e9d15a10fc61dfe4e"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/assets/fonts/be-vietnam-pro-500-vietnamese.woff2",
+    "bytes": 12172,
+    "sha256": "86341610cbe907eecf461c9159c168d5efb52bb1a33963813a08f520555d8e66"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/assets/fonts/be-vietnam-pro-600-latin.woff2",
+    "bytes": 22032,
+    "sha256": "9503dec2a7c532c8331e9600bcafea287a4fd208573b8668d85ab8d8de1863c7"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/assets/fonts/be-vietnam-pro-600-vietnamese.woff2",
+    "bytes": 12176,
+    "sha256": "97658c6f9a384f29a3005c3d96e2a0d1c810192cf68979071c290f5a377a9f99"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/assets/fonts/be-vietnam-pro-700-latin.woff2",
+    "bytes": 22152,
+    "sha256": "a193dd87699bd2e18ddf72dc271493ea82a23dad9f5c334d9f2a257b1e05fc30"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/assets/fonts/be-vietnam-pro-700-vietnamese.woff2",
+    "bytes": 12468,
+    "sha256": "4f58af2d1c3e28a9ba14c51c82db2751d78344b75bdcb34de24a1031ebe59da6"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/assets/fonts/BE_VIETNAM_PRO_OFL.txt",
+    "bytes": 4397,
+    "sha256": "6b7f8f73609a25ea78c891e34cf37b06f8a676b7ea986e941e43b009110f2a85"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/assets/fonts/fonts.css",
+    "bytes": 3672,
+    "sha256": "e9e23ac5624a0c6a32797672f5ffe52e6d8ff402593c1739e8db423b30b0d68e"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/assets/fonts/literata-600-700-latin.woff2",
+    "bytes": 85672,
+    "sha256": "7478e1920209e51dcc235d151d2056a0a6e3c54b4436f7030d256f231fe09b58"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/assets/fonts/literata-600-700-vietnamese.woff2",
+    "bytes": 17792,
+    "sha256": "401a15e7e8161680a42a07e93b8a8169cd7a312b1511af89352ef135ef5eb30f"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/assets/fonts/LITERATA_OFL.txt",
+    "bytes": 4389,
+    "sha256": "8742963604cd89dc81437811a850018fc03b2bfad686d7422c8235967c87614e"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/assets/images/archive-reading-room-stage21b.png",
+    "bytes": 1860452,
+    "sha256": "dd4e7ef694e039f064e2d3faef416f6c1388598ea1493792f7c1275b54e471dc"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/index.html",
+    "bytes": 8691,
+    "sha256": "473a4d02b434c8a8897158be4bf171cc9894ef1ab55c2c44ced1691e458587d8"
+  },
+  {
+    "path": "vietnam-history-chatbot/public/styles.css",
+    "bytes": 19027,
+    "sha256": "a93ca97865336e659c0c4e8986901f36efc09584f09c9beeb54488cce4383f59"
+  },
+  {
+    "path": "vietnam-history-chatbot/scripts/check-rag-service-health.mjs",
+    "bytes": 628,
+    "sha256": "8497902d284257549fabf4363e0b3ee3718c0285e411a3b4895c50e16ae2de5d"
+  },
+  {
+    "path": "vietnam-history-chatbot/scripts/warmup-rag-service.mjs",
+    "bytes": 1038,
+    "sha256": "acf5c461005d8e2497ee5bea3f3d3d3473a6bf39fa0c249863212f515ddacbc5"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/api/server.ts",
+    "bytes": 47604,
+    "sha256": "149cf2d351de624d73ef12860f0fc9b6fe245bb3ed0927ab4ee98f2c84fe9dee"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/chat/answer-planner.ts",
+    "bytes": 23759,
+    "sha256": "6bf8f4c110a37777d139387615c0e06c0a4c8ca34e2e117220932021a88f3521"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/chat/focus-checker.ts",
+    "bytes": 7312,
+    "sha256": "add2c0812bc20a5efa749f9c168c097481fb60a9015cc905b3618d0a882a4ccb"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/chat/followup-resolver.ts",
+    "bytes": 22041,
+    "sha256": "bf9f6623ee30e44a0acd002902608aef0dbbb701736b1513ed970aae7db059d9"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/chat/memory-policy.ts",
+    "bytes": 13535,
+    "sha256": "8745cb09b6196d90c94b48c0fb1f623fea3cb31111a9e837ce981e496fbf9859"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/chat/pipeline.ts",
+    "bytes": 56166,
+    "sha256": "a3d79efdb77ef9de778d3eaa77233053e7d18746c02b17cd572bac6f295ea057"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/chat/query-rewriter.ts",
+    "bytes": 10159,
+    "sha256": "a0b5d49f1b69a5d4087796138d430c0fcd2c604235f2c9327947ccb60a771b8a"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/chat/response-template.ts",
+    "bytes": 17137,
+    "sha256": "4d1ba6aa3e5cf49a0ae1a7ab0ca8ba48d5a7bec876958118adfa1d666d393a1c"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/chat/session-memory.ts",
+    "bytes": 32554,
+    "sha256": "9833187ec4ace4c3c7b7ad70b70a4da90aca18975997b25cb196e454c70be8b8"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/chat/template-renderer.ts",
+    "bytes": 19988,
+    "sha256": "059b220c8331249bc92cb5a42702d8ccd24be941393efbb5ab4b171cfceb444e"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/context/context-builder.ts",
+    "bytes": 52332,
+    "sha256": "634b330449f519d616888e69a346c3f7df708c6ea4901bc748f949591c69ee9f"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/evaluation/answer-quality-cases.ts",
+    "bytes": 9077,
+    "sha256": "b7abe726141a6fbac6f4b84b9af3822cd4bb98ded706beda3b34cea6c4a7efdb"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/evaluation/answer-quality-evaluator.ts",
+    "bytes": 12994,
+    "sha256": "226f0adeceed846ad0fdad61c891ae5c673746a7a3b9a7f5a7dede6cd63a2d89"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/evaluation/benchmark-runner.ts",
+    "bytes": 7118,
+    "sha256": "fea9a416f126d004e59751b2bd97603a45d341babc19beeaeabe126e41c2e68d"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/evaluation/llm-answer-judge.ts",
+    "bytes": 3546,
+    "sha256": "b0d683ca3cf53345db4721b4902d9de9697454d6320579b0080a6aecb6d607ad"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/evaluation/retrieval-evaluator.ts",
+    "bytes": 7960,
+    "sha256": "9d8102f7438a2bcde21b6b706e77db95b974bdb780fd36d7923b0757131ce960"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/evaluation/robustness-cases.ts",
+    "bytes": 23710,
+    "sha256": "dccf71bafec41f77bfccc50f8784d3845d601f0133a0fa8b242f7eafa8ff7224"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/evidence/evidence-selector.ts",
+    "bytes": 42814,
+    "sha256": "0cb67ebad8c66f3fd42edd586e86067dc57f558ed1e1cb63e5463a4de77d3604"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/evidence/focus-precision.ts",
+    "bytes": 33733,
+    "sha256": "c318619d766bb489527c67eac7865a272b2c06b4d62ec5c1f8aff5bd021de2a1"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/generation/answer-generator.ts",
+    "bytes": 25031,
+    "sha256": "fd3ec5b1ade38801819e81c8da284e8ddfbcedbe5d0b6c2fac13c12cf30ebb2d"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/generation/answer-verifier.ts",
+    "bytes": 95123,
+    "sha256": "68509e296c946e9eb545bf99372c06e0c56b33f3e36236d9e8b8a6e91c8dba1a"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/generation/citation-enricher.ts",
+    "bytes": 5516,
+    "sha256": "ed169d8c13052078b829fc9cd7cd3f7da1f84540bbf319c3fc4808109b8a1e74"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/generation/confidence-scorer.ts",
+    "bytes": 7294,
+    "sha256": "4571b268e52ad74f21d8d9cb508558f08a99b0774602b4d88d7c81c590c2169a"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/indexing/semantic-feature-extractor.ts",
+    "bytes": 19607,
+    "sha256": "ea7bca5508dc4a00e61b65854bbdeceec319c579ec65221f26eb981a15bb2fc2"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/indexing/semantic-taxonomy.ts",
+    "bytes": 10878,
+    "sha256": "d12c37dc42405b376549ac2c4bb5c61fd79e785010375eca859d87ca087d6903"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/ingestion/data-loader.ts",
+    "bytes": 22196,
+    "sha256": "dd1b5bb139d2ce573818e71f0c13d018db3cfeeadac4625d466c1d281568f808"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/ingestion/embedding-generator.ts",
+    "bytes": 10636,
+    "sha256": "e024aca910380de7995018b0def7bd1b94a88b84c9eaf04431fac37c3b6b802e"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/ingestion/embedding-input-builder.ts",
+    "bytes": 2856,
+    "sha256": "3e943f36c582e0d4fbbcfff118fe09ecd7ce231e385140081f83002a872ee9d8"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/llm/external-api-guard.ts",
+    "bytes": 3199,
+    "sha256": "c6826ad4c7e1218f3bc1312956c088ef86fc106355b8814a20986119a0da9ca5"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/llm/llm-config.ts",
+    "bytes": 2759,
+    "sha256": "bf82bf486078a37830752e28c334cdd4ffb7ede087bd7ff5b431075a8cc5f29b"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/llm/llm-provider.ts",
+    "bytes": 678,
+    "sha256": "442793813c26a9b2cac02db695102a0687b98096c9c502681f5fff43551298c7"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/llm/llm-types.ts",
+    "bytes": 1861,
+    "sha256": "f710d5c7c6db3233a583d52e76c7c80e1d2f344a9e48785d38868bff9cf4e68d"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/llm/openai-chat-compat.ts",
+    "bytes": 5907,
+    "sha256": "51c4ee813bcaea0b0d120191dba40e37eb9982bddb0511228569430dbada2ef7"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/llm/providers/local-openai-compatible-provider.ts",
+    "bytes": 15283,
+    "sha256": "c7cb9abbca70f1e3e3f2ad684df80fa33d590a152c9c3e0b18f9a7d9a570986d"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/llm/providers/noop-provider.ts",
+    "bytes": 1445,
+    "sha256": "832544a135438ed155333f6400e32a8c092038fad3ddacc294b360bcfe469aa7"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/monitoring/query-monitor.ts",
+    "bytes": 5003,
+    "sha256": "d1a319986b3b985d99ee3c98ed3d33b0a7489015d9e10763d1961bd7df9fbc07"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/policy/answer-policy.ts",
+    "bytes": 4988,
+    "sha256": "f4495eb84083d1b44ce489096151099df81f79151218231c0330d93edd0f3969"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/policy/capability-classifier.ts",
+    "bytes": 20528,
+    "sha256": "94d0833ade7706082b149e7f4396f3c0feacbb7c31119eb55e3f4cc1326c1ec2"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/policy/capability-types.ts",
+    "bytes": 2580,
+    "sha256": "57ce5fe8a480bb6f8265fff104dd8d06f2bb9b0cf8929167258755088249fb9d"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/query-normalization/historical-entity-dictionary.ts",
+    "bytes": 13263,
+    "sha256": "dee21b272ef7a43f92243846fe618d05ffb7927c6ab4e2d0eaa1705c902ac246"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/query-normalization/query-normalization-types.ts",
+    "bytes": 2653,
+    "sha256": "f0d5f05d6cc8f01d6a1ae3da6e26a7745f30ee495526812e6533b98bfbe897fd"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/query-normalization/query-normalizer.ts",
+    "bytes": 16504,
+    "sha256": "8737fc5d3fb1217096358e818030aeeab9a4fc9dc0ac1ab23341e7826d0c0fdf"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/query-normalization/vietnamese-normalize.ts",
+    "bytes": 4902,
+    "sha256": "0275f32f8974c32940b09784ba9c1e7845fb795cefa2bda2500f6c0f4e36413d"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/reranking/hard-negative-guard.ts",
+    "bytes": 6307,
+    "sha256": "c8dcf834055762d4c2b3e70b71cd738a33b58da8651170c4aac207a299ce1561"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/reranking/reranker.ts",
+    "bytes": 4905,
+    "sha256": "8ebde3cf537a877c901873afbf13c2f1bd6686607e7051bb5d43fe8b232995bf"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/retrieval/bm25-index.ts",
+    "bytes": 6244,
+    "sha256": "7105c5378fca51dbdb53dceee4bf90cfd8c894ec4799964e7d419fb133806298"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/retrieval/hybrid-search.ts",
+    "bytes": 5585,
+    "sha256": "742752ae80aadd3dfcae80c31c93f4c18ea568d5c914548abbabf13a17363fdc"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/retrieval/query-embedding-cache.ts",
+    "bytes": 2509,
+    "sha256": "da532cb1f521758aa864d1f840774fd5edea053a6e7b0ec4b0bd3fa82e932c7b"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/retrieval/retrieval-orchestrator.ts",
+    "bytes": 7193,
+    "sha256": "7bfe888748abde7d51e0ff0deff01d39bef110a85b93bf776421090f0b880d1e"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/retrieval/retrieval-reranker.ts",
+    "bytes": 13256,
+    "sha256": "467435a7dec372d6fa59b3ce32aabc92875be22dff146d7ac8b219c39302df8c"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/retrieval/rrf-fusion.ts",
+    "bytes": 8674,
+    "sha256": "4a8aaf2aa0983829275577b7d217ff7980fcf1c2d3f619edf4b14194a6dffadb"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/retrieval/vector-cache-loader.ts",
+    "bytes": 2430,
+    "sha256": "b2f7b4d4ef9c15d0f20797fbdbe5320f69f5ab48e7a685daa9d0820609ad6103"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/routing/entity-collision-map.ts",
+    "bytes": 13115,
+    "sha256": "ef918afb8f8a1b971cf94f9f1079dc2d66838cd5d2b727948bb4e8359b5fa346"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/routing/query-frame-builder.ts",
+    "bytes": 47585,
+    "sha256": "5bed80366463c25e3e9ee98e14558a5e6f55c96c02c1ddae51291a3f45f66457"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/routing/query-router.ts",
+    "bytes": 22133,
+    "sha256": "9a3a805c2ca7e31c03b850c965bdb6aeea3bf9c713f94ac9221a7ab12f4f2cf7"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/routing/scope-guard.ts",
+    "bytes": 28398,
+    "sha256": "b1325bd770134677ef711f1ac1e144fda099d97239b656ee4885b84bf4f8f1ab"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/runtime/no-cloud-guard.ts",
+    "bytes": 2908,
+    "sha256": "c6de2503943a22e8342b2db9061315b6f30d2881fd513bf4298dd92ef126ee18"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/shared/config.ts",
+    "bytes": 2044,
+    "sha256": "81cc87930a9b75f542d87851b52d5e7f1042277a2e6aee601a6ee72c2cc2ae94"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/shared/types.ts",
+    "bytes": 22002,
+    "sha256": "2f67d510d6b3ec16f668dd3d4669e6544eab37d880ac05a426f05decfea9ef69"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/shared/vector-store.ts",
+    "bytes": 4636,
+    "sha256": "8ee4ed31b104e779c84377436760c74e771dfd3e27f0518cf0a5168b578241c8"
+  },
+  {
+    "path": "vietnam-history-chatbot/src/utils/answer-cleaner.ts",
+    "bytes": 32540,
+    "sha256": "9d6e376d7ff0ca952d54b9e73284fd1bdc1ff2cc57cad859384e52e7b80e9b2d"
+  },
+  {
+    "path": "vietnam-history-chatbot/tsconfig.json",
+    "bytes": 493,
+    "sha256": "f22b526ac1b2a79e33586df9b756635b0ad2956c4d07c7598bd5e0b2ed1da6fe"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/corpus/disambiguation_rules.jsonl",
+    "bytes": 122992,
+    "sha256": "ef09d1f74bf3d3140d69f53b3a710b49e869ba4b8798a7a8f628ab92ffff6913"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/corpus/events.jsonl",
+    "bytes": 2616407,
+    "sha256": "1c3ef58efcfed9e13beaa7d744e40fbe92bad6a937dff5ed966df16e2e194f70"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/corpus/links.jsonl",
+    "bytes": 1192768,
+    "sha256": "7c30c9f66eee66b68e6e968a923675e4d8eb5743f8b14ab242b02afd1988e92c"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/corpus/runtime/combined_runtime_hybrid.jsonl",
+    "bytes": 1278027,
+    "sha256": "99fd762f24f100dc57877623ef032d9e26e6f46ef76908884565bc707c9bfe2d"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/corpus/runtime/disambiguation_rules_indexable.jsonl",
+    "bytes": 122992,
+    "sha256": "ef09d1f74bf3d3140d69f53b3a710b49e869ba4b8798a7a8f628ab92ffff6913"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/corpus/runtime/events_indexable.jsonl",
+    "bytes": 1298527,
+    "sha256": "0f01d1a66012377bd64e222cd7d0f568fb0eca888594d1a2b278b1150e59e4de"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/corpus/runtime/links_indexable.jsonl",
+    "bytes": 1192768,
+    "sha256": "7c30c9f66eee66b68e6e968a923675e4d8eb5743f8b14ab242b02afd1988e92c"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/corpus/runtime/synthesis_indexable.jsonl",
+    "bytes": 1564925,
+    "sha256": "96d849344095e7cf705d85a371a9df52ea37f61f066c8be858485b0ee788a7eb"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/corpus/sources.jsonl",
+    "bytes": 275238,
+    "sha256": "fa8d395d515afac578e9a98c13092c85eda64170cd137c33c7212a61ba90a8bf"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/corpus/synthesis/comparison_notes.jsonl",
+    "bytes": 110734,
+    "sha256": "6a2b3b2bba4e0fbd256b7f281e9ae1095e2fb3e6ed056ae0bd6a6c7bf0b228d0"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/corpus/synthesis/period_overviews.jsonl",
+    "bytes": 58624,
+    "sha256": "ca7a23e9523a2af67d13a49420960437039a9d2dc4fec1b49dcc7cafb09c43d8"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/corpus/synthesis/person_profiles.jsonl",
+    "bytes": 184246,
+    "sha256": "65805455ac83e6bc80014fc02fab091c91ec82886d41f930a7731fdcd8400d19"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/corpus/synthesis/synthesis_all.jsonl",
+    "bytes": 1833522,
+    "sha256": "d26e87776c8e016445eb536fbc6587d9c9fd2a2e0a43fabd03a6bdda0eca727a"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/corpus/synthesis/timeline_summaries.jsonl",
+    "bytes": 139408,
+    "sha256": "c6ae6c7b66cb2bb7d859f604ec87c515bc027f321fb4611acdaa85799d4e4b44"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/corpus/synthesis/treaty_explainers.jsonl",
+    "bytes": 80046,
+    "sha256": "715d80a7a09e9999956d06620d4b3876d02c619e418f74577b213aaf759b7fb3"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/docs/use_notes.json",
+    "bytes": 579,
+    "sha256": "ede27b48c80305fcb9cd3aa8005bfc8a5bc1e9d21693c877c65dcbf248ce0a9a"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/evaluation/hard_negatives.jsonl",
+    "bytes": 22843,
+    "sha256": "764395d5ee1a6727d90b659b9d05fd2356e6932707e8132fbfa5d1d7a4b6524d"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/evaluation/qa_benchmark.jsonl",
+    "bytes": 27192,
+    "sha256": "94dd3b5a6558efc8d934855d1d7c892ea4fd990d257383be1fb8f1c632eb1dae"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/evaluation/retrieval_queries.jsonl",
+    "bytes": 20889,
+    "sha256": "f75c485e726dc5afd214fcc5f79c3837fbbeaa13e01b45158a95a293a26a676c"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/links/event_entity_links.jsonl",
+    "bytes": 279551,
+    "sha256": "b15eec602558ff9fba0f51317d3a3bdd6f78bec73712a6d185e6cb9f20f1cb07"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/links/synthesis_event_links.jsonl",
+    "bytes": 47468,
+    "sha256": "93c5245be66c8d579b9fa0a255442cb073fccf7bab0868bbaa465d14c316c314"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/manifest.json",
+    "bytes": 1328,
+    "sha256": "d724928c73495f4a0fd9cfc318d920f4bf4e7d735160bac4c541ad52ae437d7e"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/README.md",
+    "bytes": 1164,
+    "sha256": "b5543ed53e18d3f61aa653f7e7663c076be564cc4d046b98631f7a690252dda3"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/benchmark-eval-audit.json",
+    "bytes": 1074,
+    "sha256": "74e382d80f7de25e250d1d88aa83a2112fd8b2d50e1bb24d375eac5efb3866de"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/BENCHMARK_EVAL_AUDIT.md",
+    "bytes": 5328,
+    "sha256": "cb3b704683e299c96031b9bb7ef518de9a66812094e16a68531c84ede5f4a94f"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/chatgpt-handoff-bundle.json",
+    "bytes": 3422,
+    "sha256": "a24e4872374cd384b4554a456565464670c814c2855752a3c48aa853c12324ae"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/CHATGPT_HANDOFF_BUNDLE.md",
+    "bytes": 7364,
+    "sha256": "6e3d0f05ff6a076ed5a805530900e4faf04e5c44ddc89cac848d406d33e1fc50"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/CLEAN_SUBMISSION_PLAN.md",
+    "bytes": 7662,
+    "sha256": "2f0d514a98c46a803bc39ed453669610c414d0a46823e0217f0fcb328891fc0b"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/corpus-schema-audit.json",
+    "bytes": 3460,
+    "sha256": "748bfd01f6f896b1467f826afde0ebc5b29c8a56fc7c05d1d88e174371b8634a"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/CORPUS_SCHEMA_AUDIT.md",
+    "bytes": 7764,
+    "sha256": "7f0561c185f0c16ed1aa155dd04b3ea9d62e9034c7ac11acfbd41873f3166ab9"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/current-data-inventory.json",
+    "bytes": 4602,
+    "sha256": "abd2a5a66b83666d8724665c0e5d983f19842e514be8a44ca51478891a9126a3"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/current-data-quality-audit.json",
+    "bytes": 1536,
+    "sha256": "237687dc446370cf2c7a4248140cb04e51acae936825858ea5f9b033913ec54e"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/CURRENT_DATA_INVENTORY.md",
+    "bytes": 7276,
+    "sha256": "616efab694e462c3673be9d50f364ee12cbd2c857d720505cc11516855cd0011"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/CURRENT_DATA_QUALITY_AUDIT.md",
+    "bytes": 5501,
+    "sha256": "8c3f84cf6757bcbe4e872d9925181260beb372f3f776ce22e954e057a81f2ec8"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/data-pack-1930-1945-integration-analysis.json",
+    "bytes": 2555,
+    "sha256": "aba8c8efb55e10c9f14312add544e225949c4d16f4a8e8c6866d5707ac11b3f1"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/data-pipeline-audit.json",
+    "bytes": 2169,
+    "sha256": "48a4f3f78004a3b7a865f77482d6445da14d4b784c4c34fd0b5e8aaf950ecac6"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/DATA_PACK_1930_1945_INTEGRATION_ANALYSIS.md",
+    "bytes": 9637,
+    "sha256": "f1bb219c83ddf6fa0417210689abb172f3d2c87913d66dded4d9357efb4e636b"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/DATA_PIPELINE_AUDIT.md",
+    "bytes": 8562,
+    "sha256": "d77fdc16a714ba906298e88687f3f8759fab203616f53e4da135db232c16f219"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/PROJECT_TREE_SUMMARY.md",
+    "bytes": 8052,
+    "sha256": "0e2dcb0b2133d716365eccd4fa4f5b0b43d6b8f9803564281c10bd4e7dee1536"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/retrieval-pipeline-audit.json",
+    "bytes": 2087,
+    "sha256": "a2b98248b011525e59ea4cab6ec53ef72f694936538fd3ac7811f734e1d91736"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/reports/RETRIEVAL_PIPELINE_AUDIT.md",
+    "bytes": 7085,
+    "sha256": "fb88440582836d1062778e9e3ea4b74a90be57c23f3021f5c75f8bfdcf5fa5b7"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/test_ps.bat",
+    "bytes": 207,
+    "sha256": "bb37020d85c511ddadb1b9612e676fd3648f92a8dd564be72a1e3f68786e9c0d"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/VERIFY_ALL.bat",
+    "bytes": 5383,
+    "sha256": "669f485335f560def09ab26f35848e543ca0f1afb58c88bab97e0774972e3d44"
+  },
+  {
+    "path": "vietnam_history_dataset_runtime_optimal_pack/verify_runner.mjs",
+    "bytes": 2645,
+    "sha256": "78c80dc3aa16c070334b9c3f717bc4047e9319861804c29289202cf9e8c91e5b"
+  }
+]

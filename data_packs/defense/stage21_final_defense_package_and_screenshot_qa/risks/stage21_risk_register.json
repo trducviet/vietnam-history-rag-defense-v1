@@ -1,0 +1,29 @@
+{
+  "stage": "DATA_PACKS_STAGE_21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA",
+  "risks": [
+    {
+      "id": "overclaim_gate_metrics",
+      "likelihood": "medium",
+      "impact": "high",
+      "mitigation": "Use the final claim boundary and state that metrics are for executed gates only."
+    },
+    {
+      "id": "wrong_demo_mode_selected",
+      "likelihood": "low",
+      "impact": "high",
+      "mitigation": "Use local/no-cloud for the primary defense and show the NO-CLOUD badge plus debug cloud call count."
+    },
+    {
+      "id": "optional_cloud_latency_visible",
+      "likelihood": "medium",
+      "impact": "medium",
+      "mitigation": "Describe API-fast as optional cloud answer generation and retain measured latency in the one-page metrics."
+    },
+    {
+      "id": "stale_historical_docs",
+      "likelihood": "low",
+      "impact": "medium",
+      "mitigation": "Use final/FINAL_DEFENSE_PACKAGE_INDEX.md and Stage20G5 report as the current entry points."
+    }
+  ]
+}

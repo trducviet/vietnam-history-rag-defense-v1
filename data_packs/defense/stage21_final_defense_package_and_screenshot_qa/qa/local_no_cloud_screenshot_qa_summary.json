@@ -1,0 +1,21 @@
+{
+  "stage": "DATA_PACKS_STAGE_21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA",
+  "endpoint": "/api/local-hybrid-chat",
+  "runtime_mode": "local_no_cloud",
+  "cases_run": 4,
+  "runtime_error_count": 0,
+  "citations_returned_case_count": 2,
+  "avg_request_wall_latency_ms": 124.2,
+  "total_cloud_api_calls": 0,
+  "total_cloud_llm_calls": 0,
+  "total_cloud_embedding_calls": 0,
+  "screenshots_created": 5,
+  "visible_text_audit": {
+    "statusBadges": "LOCAL\nNO-CLOUD\n1930-1975 GOLD\nSTAGE20G5 FINAL\nDEFAULT",
+    "runtimeDescription": "Local no-cloud endpoint -> Stage20G5 default 1930-1975 profile -> residual-clean timeline, follow-up, citation and guard behavior.",
+    "evaluationPanel": "STAGE20G5 FINAL GATE\nLocal gate cases\n79 / 79\nResidual gaps\n0\nLocal cloud calls\n0\nLocal avg latency\n135.1 ms\nCloud avg latency\n4391.7 ms\n\nKết quả trên phạm vi gate đã chạy. Ready for controlled demo under tested conditions; chưa phải production-ready.",
+    "staleStage15Visible": false,
+    "staleLatencyVisible": false
+  },
+  "status": "PASS"
+}

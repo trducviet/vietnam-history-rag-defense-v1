@@ -1,0 +1,57 @@
+{
+  "audit_date": "2026-05-17T03:36:00+07:00",
+  "data_flow": {
+    "raw_to_corpus": "Pre-built offline, not by chatbot code",
+    "corpus_to_runtime": "Pre-built offline: events.jsonl → events_indexable.jsonl",
+    "runtime_to_index": "scripts/ingest.ts → BM25 + embeddings",
+    "index_to_retrieval": "pipeline.ts → hybrid search (BM25+vector)",
+    "retrieval_to_answer": "pipeline.ts → rerank → evidence → context → generate"
+  },
+  "scripts": {
+    "ingest": {
+      "path": "scripts/ingest.ts",
+      "writes_file": true,
+      "calls_api": true,
+      "safe_read_only": false,
+      "inputs": ["events_indexable.jsonl", "synthesis_indexable.jsonl", "events.jsonl", "sources.jsonl"],
+      "outputs": ["cache/embeddings.event.json", "cache/embeddings.synthesis.json"]
+    },
+    "retrieval_eval": {
+      "path": "scripts/run-retrieval-eval.ts",
+      "writes_file": true,
+      "calls_api": false,
+      "safe_read_only": "writes report only"
+    },
+    "qa_benchmark": {
+      "path": "scripts/run-qa-benchmark.ts",
+      "writes_file": true,
+      "calls_api": true,
+      "safe_read_only": false
+    },
+    "hard_negative_check": {
+      "path": "scripts/run-hard-negative-check.ts",
+      "writes_file": true,
+      "calls_api": false,
+      "safe_read_only": "writes report only"
+    }
+  },
+  "npm_scripts": {
+    "dev": {"command": "tsx watch src/api/server.ts", "safe": false},
+    "ingest": {"command": "tsx scripts/ingest.ts", "safe": false},
+    "eval:retrieval": {"command": "tsx scripts/run-retrieval-eval.ts", "safe": "report_only"},
+    "eval:qa": {"command": "tsx scripts/run-qa-benchmark.ts", "safe": false},
+    "eval:hard-neg": {"command": "tsx scripts/run-hard-negative-check.ts", "safe": "report_only"},
+    "build": {"command": "tsc", "safe": true},
+    "start": {"command": "node dist/src/api/server.js", "safe": false}
+  },
+  "environment": {
+    "config_file": "src/shared/config.ts",
+    "env_file": ".env",
+    "variables": ["OPENAI_API_KEY", "DATA_PATH", "PORT", "HYBRID_VECTOR_WEIGHT"],
+    "models": {
+      "embedding": "text-embedding-3-large",
+      "router": "gpt-5-mini",
+      "generation": "gpt-5.4"
+    }
+  }
+}

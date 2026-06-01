@@ -1,0 +1,33 @@
+{
+  "stage": "DATA_PACKS_STAGE_21B_USER_CENTERED_VISUAL_SYSTEM_AND_MOTION_POLISH",
+  "frontend_files_modified": [
+    "vietnam-history-chatbot/public/index.html",
+    "vietnam-history-chatbot/public/styles.css",
+    "vietnam-history-chatbot/public/app.js"
+  ],
+  "local_assets_created": [
+    "vietnam-history-chatbot/public/assets/fonts/fonts.css",
+    "vietnam-history-chatbot/public/assets/fonts/*.woff2",
+    "vietnam-history-chatbot/public/assets/images/archive-reading-room-stage21b.png"
+  ],
+  "runtime_server_modified": false,
+  "retrieval_modified": false,
+  "answer_template_modified": false,
+  "corpus_modified": false,
+  "index_modified": false,
+  "embedding_rebuilt": false,
+  "default_profile_preserved": "stage20g2_candidate",
+  "local_endpoint_preserved": "POST /api/local-hybrid-chat",
+  "local_mode_cloud_api_calls_in_smoke": 0,
+  "local_mode_cloud_llm_calls_in_smoke": 0,
+  "local_mode_cloud_embedding_calls_in_smoke": 0,
+  "api_mode_explicit_cloud_calls_in_primary_smoke": {
+    "cloud_api_calls": 1,
+    "cloud_llm_calls": 1,
+    "cloud_embedding_calls": 0
+  },
+  "frontend_external_asset_requests_in_browser_audit": 0,
+  "api_mode_provider_available_during_retest": true,
+  "secret_leak_detected": false,
+  "status": "PASS"
+}

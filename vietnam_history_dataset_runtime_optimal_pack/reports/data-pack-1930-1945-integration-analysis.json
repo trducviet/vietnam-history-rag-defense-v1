@@ -1,0 +1,43 @@
+{
+  "audit_date": "2026-05-17T03:36:00+07:00",
+  "directory_structure": "data_packs/DATA_PACK_1930_1945/{manifest.json, sources/, candidates/, staging/, evaluation/, reports/}",
+  "schema_decision": "keep_and_extend",
+  "new_fields": [
+    {"field": "pack_id", "type": "string", "purpose": "provenance_tracking", "breaks_old_code": false},
+    {"field": "pack_version", "type": "string", "purpose": "version_tracking", "breaks_old_code": false},
+    {"field": "candidate_status", "type": "string", "purpose": "import_status", "breaks_old_code": false},
+    {"field": "import_recommendation", "type": "string", "purpose": "original_recommendation", "breaks_old_code": false},
+    {"field": "reliability_score", "type": "number", "purpose": "confidence", "breaks_old_code": false},
+    {"field": "original_source_evidence", "type": "string[]", "purpose": "source_tracking", "breaks_old_code": false}
+  ],
+  "import_policy": {
+    "import_core_candidate": "Create full event in staging → merge after eval",
+    "import_supporting_candidate": "Create event with lower significance → merge",
+    "convert_to_synthesis": "Create synthesis record",
+    "convert_to_entity": "Create person_profile synthesis",
+    "convert_to_disambiguation_rule": "Add to entity-collision-map.ts",
+    "needs_more_sources": "Keep in candidates, do not import",
+    "do_not_import": "Keep for reference, mark rejected"
+  },
+  "dedup_policy": {
+    "criteria": ["exact_title_match", "title_year_match", "fuzzy_title_year"],
+    "conflict_resolution": "Merge metadata, append source_ids, keep both aliases",
+    "provenance": "Use pack_id field"
+  },
+  "staging_recommended": true,
+  "staging_flow": "candidates → validate+dedup → staging → eval → merge to runtime",
+  "pre_merge_eval": ["new_events_retrievable", "no_benchmark_regression", "no_hard_negative_confusion", "citation_verified"],
+  "risks": [
+    {"risk": "Break existing benchmark", "severity": "HIGH"},
+    {"risk": "Retrieval noise", "severity": "MEDIUM"},
+    {"risk": "Citation confusion", "severity": "MEDIUM"},
+    {"risk": "Source becoming event", "severity": "HIGH"},
+    {"risk": "Embedding cache invalidation", "severity": "HIGH"},
+    {"risk": "Index size increase", "severity": "LOW"}
+  ],
+  "existing_overlap_1930_1945": {
+    "event_count": 35,
+    "high_overlap_topics": ["Đảng CSVN thành lập", "Xô Viết Nghệ Tĩnh", "Việt Minh", "CMT8"],
+    "gap_topics": ["HNTW 6-7", "Phong trào dân chủ 1936-1939", "Chính phủ Trần Trọng Kim", "Nạn đói 1945 chi tiết"]
+  }
+}

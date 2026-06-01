@@ -1,0 +1,88 @@
+{
+  "reports": [
+    {
+      "path": "data_packs/final_report/Vietnam_History_RAG_Final_Report.md",
+      "role": "final",
+      "reason": "Main academic final report",
+      "superseded_by": null
+    },
+    {
+      "path": "data_packs/reports/STAGE_20G5_PROMOTE_STAGE20G4_DEFAULT_AND_FINAL_DUAL_MODE_QA_REPORT.md",
+      "role": "primary",
+      "reason": "Current default-profile promotion and dual-mode gate evidence",
+      "superseded_by": null
+    },
+    {
+      "path": "data_packs/reports/STAGE_21_FINAL_DEFENSE_PACKAGE_AND_SCREENSHOT_QA_REPORT.md",
+      "role": "primary",
+      "reason": "Current defense package and local screenshot QA evidence",
+      "superseded_by": null
+    },
+    {
+      "path": "data_packs/reports/STAGE_21A_USER_FACING_WEB_EXPERIENCE_REDESIGN_AND_UI_QA_REPORT.md",
+      "role": "historical",
+      "reason": "Earlier reader-facing website redesign evidence",
+      "superseded_by": "STAGE_21B_USER_CENTERED_VISUAL_SYSTEM_AND_MOTION_POLISH_REPORT"
+    },
+    {
+      "path": "data_packs/reports/STAGE_21B_USER_CENTERED_VISUAL_SYSTEM_AND_MOTION_POLISH_REPORT.md",
+      "role": "primary",
+      "reason": "Current reader-facing visual system and responsive UI QA evidence",
+      "superseded_by": null
+    },
+    {
+      "path": "final/FINAL_RELEASE_ACCEPTANCE.md",
+      "role": "primary",
+      "reason": "In-package clean release acceptance boundary; external Stage22A audit retained in workspace",
+      "superseded_by": null
+    },
+    {
+      "path": "data_packs/reports/STAGE_13B_FINAL_REPORT_WRITING_NO_CLOUD_REPORT.md",
+      "role": "primary",
+      "reason": "Final report writing stage",
+      "superseded_by": null
+    },
+    {
+      "path": "data_packs/reports/STAGE_13D_WEB_DEMO_GENERALIZED_ANSWER_QUALITY_GUARD_NO_CLOUD_REPORT.md",
+      "role": "primary",
+      "reason": "Latest answer quality guard stage",
+      "superseded_by": null
+    },
+    {
+      "path": "data_packs/reports/STAGE_13D_WEB_DEMO_QA_CAPTURE_NO_EVALUATION_NO_CLOUD_REPORT.md",
+      "role": "primary",
+      "reason": "Latest actual output capture",
+      "superseded_by": null
+    },
+    {
+      "path": "data_packs/reports/STAGE_14A0_PROJECT_STRUCTURE_DISCOVERY_NO_CLOUD_REPORT.md",
+      "role": "primary",
+      "reason": "Repository discovery source for safe consolidation",
+      "superseded_by": null
+    },
+    {
+      "path": "data_packs/reports/STAGE_14A_PROJECT_STRUCTURE_CONSOLIDATION_NO_CLOUD_REPORT.md",
+      "role": "primary",
+      "reason": "Safe consolidation report",
+      "superseded_by": null
+    },
+    {
+      "path": "data_packs/reports/STAGE_13D_LOCAL_WEB_DEMO_PACKAGING_NO_CLOUD_REPORT.md",
+      "role": "historical",
+      "reason": "Initial web demo packaging evidence",
+      "superseded_by": "STAGE_13D_WEB_DEMO_LOCAL_HYBRID_RUNTIME_ALIGNMENT_NO_CLOUD_REPORT"
+    },
+    {
+      "path": "data_packs/reports/STAGE_13D_WEB_DEMO_LOCAL_HYBRID_RUNTIME_ALIGNMENT_NO_CLOUD_REPORT.md",
+      "role": "historical",
+      "reason": "Confirmed endpoint alignment to local hybrid runtime",
+      "superseded_by": "STAGE_13D_WEB_DEMO_GENERALIZED_ANSWER_QUALITY_GUARD_NO_CLOUD_REPORT"
+    },
+    {
+      "path": "data_packs/reports/STAGE_13D_WEB_DEMO_ANSWER_QUALITY_ROOT_CAUSE_AUDIT_NO_CLOUD_REPORT.md",
+      "role": "historical",
+      "reason": "Root cause audit for answer quality issues",
+      "superseded_by": "STAGE_13D_WEB_DEMO_GENERALIZED_ANSWER_QUALITY_GUARD_NO_CLOUD_REPORT"
+    }
+  ]
+}

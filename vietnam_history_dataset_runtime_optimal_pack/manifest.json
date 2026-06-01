@@ -1,0 +1,30 @@
+{
+  "package_name": "Vietnam History Runtime Optimal Pack",
+  "package_version": "runtime_optimal_v1",
+  "built_from": {
+    "base_corpus": "v4.0_gold_step12b",
+    "synthesis_corpus": "v4.0_gold_step13_synthesis",
+    "benchmark_artifacts": "v4.0_gold_step11b + v4.0_gold",
+    "entity_links": "v4.0_gold"
+  },
+  "recommended_use": "Use corpus/runtime/combined_runtime_hybrid.jsonl for one-index hybrid experiments, or split events_indexable.jsonl and synthesis_indexable.jsonl into two indexes for best chatbot quality.",
+  "counts": {
+    "events_total": 434,
+    "events_indexable": 426,
+    "synthesis_docs": 100,
+    "combined_runtime_docs": 526
+  },
+  "included_files": {
+    "base_events": "corpus/events.jsonl",
+    "sources": "corpus/sources.jsonl",
+    "synthesis_all": "corpus/synthesis/synthesis_all.jsonl",
+    "runtime_events": "corpus/runtime/events_indexable.jsonl",
+    "runtime_synthesis": "corpus/runtime/synthesis_indexable.jsonl",
+    "runtime_combined": "corpus/runtime/combined_runtime_hybrid.jsonl",
+    "event_entity_links": "links/event_entity_links.jsonl",
+    "synthesis_event_links": "links/synthesis_event_links.jsonl",
+    "qa_benchmark": "evaluation/qa_benchmark.jsonl",
+    "retrieval_queries": "evaluation/retrieval_queries.jsonl",
+    "hard_negatives": "evaluation/hard_negatives.jsonl"
+  }
+}
